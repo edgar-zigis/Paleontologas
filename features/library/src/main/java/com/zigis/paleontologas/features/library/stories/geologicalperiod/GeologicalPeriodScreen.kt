@@ -1,6 +1,7 @@
 package com.zigis.paleontologas.features.library.stories.geologicalperiod
 
 import android.content.res.Configuration
+import android.widget.Toast
 import androidx.compose.animation.core.Animatable
 import androidx.compose.animation.core.FastOutSlowInEasing
 import androidx.compose.animation.core.tween
@@ -25,6 +26,7 @@ import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.verticalScroll
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
@@ -55,7 +57,9 @@ import com.zigis.paleontologas.core.providers.LifecycleEventHandler
 import com.zigis.paleontologas.core.ui.NavigableScaffold
 import com.zigis.paleontologas.core.ui.theme.ApplicationTheme
 import com.zigis.paleontologas.features.library.R
+import com.zigis.paleontologas.features.library.data.PeriodCharacteristics
 import com.zigis.paleontologas.features.library.stories.geologicalperiod.list.GeologicalPeriodListItemView
+import com.zigis.paleontologas.features.quiz.stories.progress.views.PaywallSheet
 import kotlinx.coroutines.launch
 import org.koin.androidx.compose.koinViewModel
 
@@ -89,6 +93,14 @@ private fun GeologicalPeriodScreenUiImplementation(
     val context = LocalContext.current
     val scrollState = rememberScrollState()
     val coroutineScope = rememberCoroutineScope()
+    val localizedTitle = context.getString(viewState.title)
+    val hasAdditionalSection = context.getString(viewState.additionalTitle).isNotBlank()
+
+    LaunchedEffect(viewState.videoDownloadNotice) {
+        if (viewState.videoDownloadNotice > 0) {
+            Toast.makeText(context, R.string.video_downloading, Toast.LENGTH_SHORT).show()
+        }
+    }
 
     NavigableScaffold(
         title = context.getString(viewState.title),
@@ -115,7 +127,7 @@ private fun GeologicalPeriodScreenUiImplementation(
                 val artworkResource = painterResource(id = context.getDrawableId(viewState.artwork))
                 Image(
                     artworkResource,
-                    contentDescription = "LifeForm image",
+                    contentDescription = localizedTitle,
                     contentScale = ContentScale.Fit,
                     modifier = Modifier
                         .fillMaxWidth()
@@ -125,7 +137,7 @@ private fun GeologicalPeriodScreenUiImplementation(
                 )
 
                 Text(
-                    text = context.getString(viewState.artworkAuthor),
+                    text = if (viewState.artworkAuthor.isBlank()) "" else "© ${viewState.artworkAuthor}",
                     color = ApplicationTheme.colors.headingTextSecondary,
                     style = ApplicationTheme.typography.caption1,
                     maxLines = 1,
@@ -151,7 +163,7 @@ private fun GeologicalPeriodScreenUiImplementation(
                 )
 
                 Text(
-                    text = context.getString(R.string.mya, viewState.timeScale),
+                    text = stringResource(R.string.mya, viewState.timeScale),
                     color = ApplicationTheme.colors.contentText,
                     style = ApplicationTheme.typography.subtitle1,
                     fontStyle = FontStyle.Italic,
@@ -182,12 +194,14 @@ private fun GeologicalPeriodScreenUiImplementation(
                     )
                 }
 
-                Text(
-                    text = context.getString(viewState.environmentDescription),
-                    color = ApplicationTheme.colors.contentText,
-                    style = ApplicationTheme.typography.content,
-                    modifier = Modifier
-                        .padding(8.dp)
+                EnvironmentalMetrics(
+                    timeScale = viewState.timeScale,
+                    characteristics = listOf(
+                        viewState.earlyPartCharacteristics,
+                        viewState.midPartCharacteristics,
+                        viewState.latePartCharacteristics
+                    ),
+                    modifier = Modifier.padding(8.dp)
                 )
 
                 Row(
@@ -218,6 +232,16 @@ private fun GeologicalPeriodScreenUiImplementation(
                     modifier = Modifier
                         .padding(8.dp)
                 )
+
+                if (!hasAdditionalSection) {
+                    GeologicalPeriodVideoPreview(
+                        videoUri = viewState.videoUri,
+                        artworkResourceId = context.getDrawableId(viewState.artwork),
+                        title = localizedTitle,
+                        onPlay = { sendIntent(GeologicalPeriodScreenIntent.RequestVideo) },
+                        modifier = Modifier.padding(horizontal = 4.dp, vertical = 4.dp)
+                    )
+                }
 
                 if (viewState.map.isNotBlank()) {
                     val mapScale = remember { Animatable(1f) }
@@ -276,7 +300,7 @@ private fun GeologicalPeriodScreenUiImplementation(
                     ) {
                         Image(
                             painter = painterResource(id = context.getDrawableId(viewState.map)),
-                            contentDescription = "LifeForm image",
+                            contentDescription = context.getString(R.string.environment),
                             contentScale = ContentScale.Crop,
                             modifier = Modifier
                                 .fillMaxWidth()
@@ -328,6 +352,14 @@ private fun GeologicalPeriodScreenUiImplementation(
                         style = ApplicationTheme.typography.content,
                         modifier = Modifier
                             .padding(8.dp)
+                    )
+
+                    GeologicalPeriodVideoPreview(
+                        videoUri = viewState.videoUri,
+                        artworkResourceId = context.getDrawableId(viewState.artwork),
+                        title = localizedTitle,
+                        onPlay = { sendIntent(GeologicalPeriodScreenIntent.RequestVideo) },
+                        modifier = Modifier.padding(horizontal = 4.dp, vertical = 4.dp)
                     )
                 }
 
@@ -390,6 +422,25 @@ private fun GeologicalPeriodScreenUiImplementation(
             }
         }
     }
+
+    if (viewState.displayPaywallSheet) {
+        PaywallSheet(
+            onDismiss = {
+                sendIntent(GeologicalPeriodScreenIntent.DismissPaywall(attemptPurchase = false))
+            },
+            onSubmit = {
+                sendIntent(GeologicalPeriodScreenIntent.DismissPaywall(attemptPurchase = true))
+            },
+        )
+    }
+
+    if (viewState.displayVideo && viewState.videoUri != null) {
+        GeologicalPeriodVideoPlayer(
+            videoUri = viewState.videoUri,
+            title = localizedTitle,
+            onDismiss = { sendIntent(GeologicalPeriodScreenIntent.DismissVideo) },
+        )
+    }
 }
 
 @Preview(uiMode = Configuration.UI_MODE_NIGHT_NO)
@@ -403,6 +454,15 @@ private fun GeologicalPeriodScreenPreview() {
             artworkAuthor = "© Masato Hattori",
             timeScale = "2.58–0",
             environmentDescription = "quaternary_physics",
+            earlyPartCharacteristics = PeriodCharacteristics(
+                2.58, 0.77, listOf(26.5, 26.0, 27.5), listOf(14.5, 11.0, 14.0), listOf(20.95, 20.95)
+            ),
+            midPartCharacteristics = PeriodCharacteristics(
+                0.77, 0.0117, listOf(27.5, 25.2, 28.0, 25.0), listOf(14.0, 9.0, 15.0, 9.0), listOf(20.95, 20.95)
+            ),
+            latePartCharacteristics = PeriodCharacteristics(
+                0.0117, 0.0, listOf(25.0, 27.5, 28.0), listOf(9.0, 14.0, 15.0), listOf(20.95, 20.95)
+            ),
             description = "quaternary_description",
             map = "item_quaternary_map_1",
             additionalTitle = "quaternary_additional_title",

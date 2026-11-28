@@ -30,7 +30,10 @@ class PeriodRepository(
                     artwork = it.artworkId,
                     artworkAuthor = it.artworkAuthor ?: "",
                     map = it.mapId ?: "",
-                    mapAuthor = it.mapAuthor ?: ""
+                    mapAuthor = it.mapAuthor ?: "",
+                    earlyPartCharacteristics = it.earlyPartCharacteristics,
+                    midPartCharacteristics = it.midPartCharacteristics,
+                    latePartCharacteristics = it.latePartCharacteristics
                 )
             }
         )
