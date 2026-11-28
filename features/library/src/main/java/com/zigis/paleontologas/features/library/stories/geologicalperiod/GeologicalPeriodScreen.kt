@@ -99,6 +99,7 @@ private fun GeologicalPeriodScreenUiImplementation(
     LaunchedEffect(viewState.videoDownloadNotice) {
         if (viewState.videoDownloadNotice > 0) {
             Toast.makeText(context, R.string.video_downloading, Toast.LENGTH_SHORT).show()
+            sendIntent(GeologicalPeriodScreenIntent.VideoDownloadNoticeDisplayed)
         }
     }
 
