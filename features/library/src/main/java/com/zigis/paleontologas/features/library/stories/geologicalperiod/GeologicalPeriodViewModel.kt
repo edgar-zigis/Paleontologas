@@ -43,6 +43,7 @@ class GeologicalPeriodViewModel(
             is Initialize -> initialize(periodId = intent.periodId)
             is OpenLifeForm -> libraryRouter.openLifeForm(intent.lifeFormId)
             RequestVideo -> requestVideo()
+            VideoDownloadNoticeDisplayed -> updateState { it.copy(videoDownloadNotice = 0) }
             DismissVideo -> updateState { it.copy(displayVideo = false) }
             is DismissPaywall -> dismissPaywall(intent.attemptPurchase)
             InvokeBack -> libraryRouter.popCurrentScreen()
