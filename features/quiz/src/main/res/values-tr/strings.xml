@@ -35,7 +35,7 @@
 
     <string name="hadean_question_1_image">item_hadean</string>
     <string name="hadean_question_1">Hadeyen Eonu\'nda ortalama yüzey sıcaklığı hangi aralıktaydı?</string>
-    <string name="hadean_variant_1_1">70-2100 °C</string>
+    <string name="hadean_variant_1_1">70-2000 °C</string>
     <string name="hadean_variant_1_2">10-25 °C</string>
     <string name="hadean_variant_1_3">-50-0 °C</string>
     <string name="hadean_variant_1_4">3000-5000 °C</string>
@@ -97,7 +97,7 @@
 
     <string name="archean_question_1_image">item_archean</string>
     <string name="archean_question_1">Arkeyan Eonu\'nda ortalama sıcaklık ne kadardı?</string>
-    <string name="archean_variant_1_1">45-70 °C</string>
+    <string name="archean_variant_1_1">35-60 °C</string>
     <string name="archean_variant_1_2">10-20 °C</string>
     <string name="archean_variant_1_3">-50 ila -30 °C</string>
     <string name="archean_variant_1_4">100-120 °C</string>
@@ -293,7 +293,7 @@
 
     <string name="proterozoic_question_1_image">item_proterozoic</string>
     <string name="proterozoic_question_1">Proterozoyik Eonu boyunca Dünya\'daki ortalama sıcaklık ne kadardı?</string>
-    <string name="proterozoic_variant_1_1">5-45 °C</string>
+    <string name="proterozoic_variant_1_1">-30-30 °C</string>
     <string name="proterozoic_variant_1_2">10-25 °C</string>
     <string name="proterozoic_variant_1_3">-10-0 °C</string>
     <string name="proterozoic_variant_1_4">40-80 °C</string>
@@ -725,13 +725,13 @@
 
     <string name="cambrian_question_1_image">item_cambrian</string>
     <string name="cambrian_question_1">Kambriyen Dönemi\'nde ortalama sıcaklık ne kadardı?</string>
-    <string name="cambrian_variant_1_1">21 °C</string>
+    <string name="cambrian_variant_1_1">25 °C</string>
     <string name="cambrian_variant_1_2">14 °C</string>
     <string name="cambrian_variant_1_3">30 °C</string>
     <string name="cambrian_variant_1_4">-5 °C</string>
     <string name="cambrian_question_2_image">item_cambrian</string>
     <string name="cambrian_question_2">Kambriyen Dönemi\'nde atmosferdeki oksijen seviyesi ne kadardı?</string>
-    <string name="cambrian_variant_2_1">12.5%</string>
+    <string name="cambrian_variant_2_1">12%</string>
     <string name="cambrian_variant_2_2">21%</string>
     <string name="cambrian_variant_2_3">5%</string>
     <string name="cambrian_variant_2_4">35%</string>
@@ -1305,13 +1305,13 @@
 
     <string name="ordovician_question_1_image">item_ordovician</string>
     <string name="ordovician_question_1">Ordovisyen döneminde ortalama yüzey sıcaklığı ne kadardı?</string>
-    <string name="ordovician_variant_1_1">16 °C</string>
-    <string name="ordovician_variant_1_2">22 °C</string>
+    <string name="ordovician_variant_1_1">23 °C</string>
+    <string name="ordovician_variant_1_2">9 °C</string>
     <string name="ordovician_variant_1_3">10 °C</string>
     <string name="ordovician_variant_1_4">30 °C</string>
     <string name="ordovician_question_2_image">item_ordovician</string>
     <string name="ordovician_question_2">Ordovisyen döneminde atmosferdeki oksijen seviyesi ne kadardı?</string>
-    <string name="ordovician_variant_2_1">13.5%</string>
+    <string name="ordovician_variant_2_1">15%</string>
     <string name="ordovician_variant_2_2">21%</string>
     <string name="ordovician_variant_2_3">5%</string>
     <string name="ordovician_variant_2_4">35%</string>
@@ -1656,13 +1656,13 @@
 
     <string name="silurian_question_1_image">item_silurian</string>
     <string name="silurian_question_1">Silüryen Dönemi\'nde ortalama sıcaklık ne kadardı?</string>
-    <string name="silurian_variant_1_1">17 °C</string>
+    <string name="silurian_variant_1_1">22 °C</string>
     <string name="silurian_variant_1_2">25 °C</string>
     <string name="silurian_variant_1_3">10 °C</string>
     <string name="silurian_variant_1_4">30 °C</string>
     <string name="silurian_question_2_image">item_silurian</string>
     <string name="silurian_question_2">Silüryen Dönemi\'nde atmosferdeki oksijen seviyesi ne kadardı?</string>
-    <string name="silurian_variant_2_1">14%</string>
+    <string name="silurian_variant_2_1">18%</string>
     <string name="silurian_variant_2_2">21%</string>
     <string name="silurian_variant_2_3">5%</string>
     <string name="silurian_variant_2_4">30%</string>
@@ -2014,14 +2014,14 @@
 
     <string name="devonian_question_1_image">item_devonian</string>
     <string name="devonian_question_1">Devoniyen Dönemi\'nde ortalama sıcaklık ne kadardı?</string>
-    <string name="devonian_variant_1_1">20 °C</string>
+    <string name="devonian_variant_1_1">21 °C</string>
     <string name="devonian_variant_1_2">10 °C</string>
     <string name="devonian_variant_1_3">35 °C</string>
     <string name="devonian_variant_1_4">4 °C</string>
     <string name="devonian_question_2_image">item_devonian</string>
     <string name="devonian_question_2">Devoniyen Dönemi\'nde atmosferdeki oksijen seviyesi ne kadardı?</string>
-    <string name="devonian_variant_2_1">15%</string>
-    <string name="devonian_variant_2_2">21%</string>
+    <string name="devonian_variant_2_1">20%</string>
+    <string name="devonian_variant_2_2">15%</string>
     <string name="devonian_variant_2_3">5%</string>
     <string name="devonian_variant_2_4">30%</string>
     <string name="devonian_question_3_image">item_devonian</string>
@@ -2735,13 +2735,13 @@
 
     <string name="carboniferous_question_1_image">item_carboniferous</string>
     <string name="carboniferous_question_1">Karbonifer Dönemi\'nde ortalama yüzey sıcaklığı ne kadardı?</string>
-    <string name="carboniferous_variant_1_1">14 °C</string>
+    <string name="carboniferous_variant_1_1">15 °C</string>
     <string name="carboniferous_variant_1_2">20 °C</string>
     <string name="carboniferous_variant_1_3">9 °C</string>
     <string name="carboniferous_variant_1_4">25 °C</string>
     <string name="carboniferous_question_2_image">item_carboniferous</string>
     <string name="carboniferous_question_2">Karbonifer Dönemi\'nde atmosferdeki oksijen oranı ne kadardı?</string>
-    <string name="carboniferous_variant_2_1">32.5%</string>
+    <string name="carboniferous_variant_2_1">30%</string>
     <string name="carboniferous_variant_2_2">21%</string>
     <string name="carboniferous_variant_2_3">15%</string>
     <string name="carboniferous_variant_2_4">10.5%</string>
@@ -3449,13 +3449,13 @@
 
     <string name="permian_question_1_image">item_permian</string>
     <string name="permian_question_1">Permiyen Dönemi\'nde ortalama yüzey sıcaklığı ne kadardı?</string>
-    <string name="permian_variant_1_1">16 °C</string>
+    <string name="permian_variant_1_1">21 °C</string>
     <string name="permian_variant_1_2">25 °C</string>
     <string name="permian_variant_1_3">10 °C</string>
     <string name="permian_variant_1_4">30 °C</string>
     <string name="permian_question_2_image">item_permian</string>
     <string name="permian_question_2">Permiyen Dönemi\'nde atmosferdeki oksijen seviyesi ne kadardı?</string>
-    <string name="permian_variant_2_1">23%</string>
+    <string name="permian_variant_2_1">25%</string>
     <string name="permian_variant_2_2">35%</string>
     <string name="permian_variant_2_3">15%</string>
     <string name="permian_variant_2_4">10%</string>
@@ -3955,13 +3955,13 @@
 
     <string name="triassic_question_1_image">item_triassic</string>
     <string name="triassic_question_1">Triyas döneminde ortalama yüzey sıcaklığı ne kadardı?</string>
-    <string name="triassic_variant_1_1">17 °C</string>
-    <string name="triassic_variant_1_2">25 °C</string>
+    <string name="triassic_variant_1_1">25 °C</string>
+    <string name="triassic_variant_1_2">16 °C</string>
     <string name="triassic_variant_1_3">10 °C</string>
     <string name="triassic_variant_1_4">30 °C</string>
     <string name="triassic_question_2_image">item_triassic</string>
     <string name="triassic_question_2">Triyas döneminde atmosferdeki oksijen seviyesi ne kadardı?</string>
-    <string name="triassic_variant_2_1">16%</string>
+    <string name="triassic_variant_2_1">15%</string>
     <string name="triassic_variant_2_2">21%</string>
     <string name="triassic_variant_2_3">10%</string>
     <string name="triassic_variant_2_4">30%</string>
@@ -4796,13 +4796,13 @@
 
     <string name="jurassic_question_1_image">item_jurassic</string>
     <string name="jurassic_question_1">Jura Dönemi\'nde ortalama sıcaklık ne kadardı?</string>
-    <string name="jurassic_variant_1_1">16,5 °C</string>
-    <string name="jurassic_variant_1_2">22,0 °C</string>
+    <string name="jurassic_variant_1_1">23 °C</string>
+    <string name="jurassic_variant_1_2">18 °C</string>
     <string name="jurassic_variant_1_3">12,5 °C</string>
     <string name="jurassic_variant_1_4">30,0 °C</string>
     <string name="jurassic_question_2_image">item_jurassic</string>
     <string name="jurassic_question_2">Jura Dönemi\'nde atmosferdeki oksijen seviyesi ne kadardı?</string>
-    <string name="jurassic_variant_2_1">26%</string>
+    <string name="jurassic_variant_2_1">19%</string>
     <string name="jurassic_variant_2_2">21%</string>
     <string name="jurassic_variant_2_3">15%</string>
     <string name="jurassic_variant_2_4">35%</string>
@@ -5739,13 +5739,13 @@
 
     <string name="cretaceous_question_1_image">item_cretaceous</string>
     <string name="cretaceous_question_1">Kretase Dönemi\'nde ortalama sıcaklık ne kadardı?</string>
-    <string name="cretaceous_variant_1_1">18 °C</string>
+    <string name="cretaceous_variant_1_1">24 °C</string>
     <string name="cretaceous_variant_1_2">10 °C</string>
-    <string name="cretaceous_variant_1_3">25 °C</string>
+    <string name="cretaceous_variant_1_3">15 °C</string>
     <string name="cretaceous_variant_1_4">32 °C</string>
     <string name="cretaceous_question_2_image">item_cretaceous</string>
     <string name="cretaceous_question_2">Kretase Dönemi\'nde atmosferdeki oksijen oranı ne kadardı?</string>
-    <string name="cretaceous_variant_2_1">30%</string>
+    <string name="cretaceous_variant_2_1">26%</string>
     <string name="cretaceous_variant_2_2">15%</string>
     <string name="cretaceous_variant_2_3">50%</string>
     <string name="cretaceous_variant_2_4">5%</string>
@@ -7429,13 +7429,13 @@
 
     <string name="paleogene_question_1_image">item_paleogene</string>
     <string name="paleogene_question_1">Paleojen döneminde ortalama sıcaklık ne kadardı?</string>
-    <string name="paleogene_variant_1_1">18 °C</string>
+    <string name="paleogene_variant_1_1">22 °C</string>
     <string name="paleogene_variant_1_2">25 °C</string>
     <string name="paleogene_variant_1_3">12 °C</string>
     <string name="paleogene_variant_1_4">30 °C</string>
     <string name="paleogene_question_2_image">item_paleogene</string>
     <string name="paleogene_question_2">Paleojen döneminde atmosferdeki oksijen seviyesi ne kadardı?</string>
-    <string name="paleogene_variant_2_1">26%</string>
+    <string name="paleogene_variant_2_1">23%</string>
     <string name="paleogene_variant_2_2">21%</string>
     <string name="paleogene_variant_2_3">35%</string>
     <string name="paleogene_variant_2_4">15%</string>
@@ -8231,7 +8231,7 @@
 
     <string name="neogene_question_1_image">item_neogene</string>
     <string name="neogene_question_1">Neojen Dönemi\'nde ortalama sıcaklık ne kadardı?</string>
-    <string name="neogene_variant_1_1">14 °C</string>
+    <string name="neogene_variant_1_1">17 °C</string>
     <string name="neogene_variant_1_2">22 °C</string>
     <string name="neogene_variant_1_3">8 °C</string>
     <string name="neogene_variant_1_4">30 °C</string>
@@ -8790,7 +8790,7 @@
 
     <string name="quaternary_question_1_image">item_quaternary</string>
     <string name="quaternary_question_1">Kuvaterner döneminde ortalama sıcaklık kaç dereceydi?</string>
-    <string name="quaternary_variant_1_1">14 °C</string>
+    <string name="quaternary_variant_1_1">12 °C</string>
     <string name="quaternary_variant_1_2">18 °C</string>
     <string name="quaternary_variant_1_3">9 °C</string>
     <string name="quaternary_variant_1_4">22 °C</string>

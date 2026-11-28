@@ -50,9 +50,9 @@ fun LeaderboardRow(
         ) {
             Text(
                 text = "#${player.ranking}",
-                modifier = Modifier.width(35.dp),
+                modifier = Modifier.width(38.dp),
                 style = TextStyle(
-                    fontSize = 18.sp,
+                    fontSize = 17.sp,
                     fontFamily = ThemeFonts.Gilroy,
                     fontWeight = FontWeight.Medium,
                     color = ApplicationTheme.colors.contentText.copy(alpha = 0.6f)
@@ -62,7 +62,7 @@ fun LeaderboardRow(
             Text(
                 text = player.name,
                 style = TextStyle(
-                    fontSize = 18.sp,
+                    fontSize = 17.sp,
                     fontFamily = ThemeFonts.Gilroy,
                     fontWeight = FontWeight.Medium,
                     color = ApplicationTheme.colors.contentText
@@ -74,7 +74,7 @@ fun LeaderboardRow(
             Text(
                 text = "${player.points} XP",
                 style = TextStyle(
-                    fontSize = 18.sp,
+                    fontSize = 17.sp,
                     fontFamily = ThemeFonts.Gilroy,
                     fontWeight = FontWeight.Medium,
                     color = ApplicationTheme.colors.contentText.copy(alpha = 0.7f)

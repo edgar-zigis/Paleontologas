@@ -68,7 +68,7 @@
 
     <string name="hadean_question_1_image">item_hadean</string>
     <string name="hadean_question_1">Какова была средняя температура поверхности в катархее?</string>
-    <string name="hadean_variant_1_1">70–2100 °C</string>
+    <string name="hadean_variant_1_1">70–2000 °C</string>
     <string name="hadean_variant_1_2">10–25 °C</string>
     <string name="hadean_variant_1_3">От -50 до 0 °C</string>
     <string name="hadean_variant_1_4">3000–5000 °C</string>
@@ -140,7 +140,7 @@
 
     <string name="archean_question_1_image">item_archean</string>
     <string name="archean_question_1">Какова была средняя температура в архейском эоне?</string>
-    <string name="archean_variant_1_1">45–70 °C</string>
+    <string name="archean_variant_1_1">35–60 °C</string>
     <string name="archean_variant_1_2">10–20 °C</string>
     <string name="archean_variant_1_3">От -50 до -30 °C</string>
     <string name="archean_variant_1_4">100–120 °C</string>
@@ -368,7 +368,7 @@
 
     <string name="proterozoic_question_1_image">item_proterozoic</string>
     <string name="proterozoic_question_1">Какова была средняя температура на Земле в протерозойском эоне?</string>
-    <string name="proterozoic_variant_1_1">5–45 °C</string>
+    <string name="proterozoic_variant_1_1">-30–30 °C</string>
     <string name="proterozoic_variant_1_2">10–25 °C</string>
     <string name="proterozoic_variant_1_3">От -10 до 0 °C</string>
     <string name="proterozoic_variant_1_4">40–80 °C</string>
@@ -870,14 +870,14 @@
 
     <string name="cambrian_question_1_image">item_cambrian</string>
     <string name="cambrian_question_1">Какова была средняя температура в кембрийском периоде?</string>
-    <string name="cambrian_variant_1_1">21 °C</string>
+    <string name="cambrian_variant_1_1">25 °C</string>
     <string name="cambrian_variant_1_2">14 °C</string>
     <string name="cambrian_variant_1_3">30 °C</string>
     <string name="cambrian_variant_1_4">-5 °C</string>
 
     <string name="cambrian_question_2_image">item_cambrian</string>
     <string name="cambrian_question_2">Каков был уровень атмосферного кислорода в кембрийском периоде?</string>
-    <string name="cambrian_variant_2_1" formatted="false">12,5%</string>
+    <string name="cambrian_variant_2_1" formatted="false">12%</string>
     <string name="cambrian_variant_2_2" formatted="false">21%</string>
     <string name="cambrian_variant_2_3" formatted="false">5%</string>
     <string name="cambrian_variant_2_4" formatted="false">35%</string>
@@ -1544,14 +1544,14 @@
 
     <string name="ordovician_question_1_image">item_ordovician</string>
     <string name="ordovician_question_1">Какова была средняя температура поверхности в ордовикском периоде?</string>
-    <string name="ordovician_variant_1_1">16 °C</string>
-    <string name="ordovician_variant_1_2">22 °C</string>
+    <string name="ordovician_variant_1_1">23 °C</string>
+    <string name="ordovician_variant_1_2">9 °C</string>
     <string name="ordovician_variant_1_3">10 °C</string>
     <string name="ordovician_variant_1_4">30 °C</string>
 
     <string name="ordovician_question_2_image">item_ordovician</string>
     <string name="ordovician_question_2">Каков был уровень атмосферного кислорода в ордовикском периоде?</string>
-    <string name="ordovician_variant_2_1" formatted="false">13,5%</string>
+    <string name="ordovician_variant_2_1" formatted="false">15%</string>
     <string name="ordovician_variant_2_2" formatted="false">21%</string>
     <string name="ordovician_variant_2_3" formatted="false">5%</string>
     <string name="ordovician_variant_2_4" formatted="false">35%</string>
@@ -1952,14 +1952,14 @@
 
     <string name="silurian_question_1_image">item_silurian</string>
     <string name="silurian_question_1">Какова была средняя температура в силурийском периоде?</string>
-    <string name="silurian_variant_1_1">17 °C</string>
+    <string name="silurian_variant_1_1">22 °C</string>
     <string name="silurian_variant_1_2">25 °C</string>
     <string name="silurian_variant_1_3">10 °C</string>
     <string name="silurian_variant_1_4">30 °C</string>
 
     <string name="silurian_question_2_image">item_silurian</string>
     <string name="silurian_question_2">Каков был уровень атмосферного кислорода в силуре?</string>
-    <string name="silurian_variant_2_1" formatted="false">14%</string>
+    <string name="silurian_variant_2_1" formatted="false">18%</string>
     <string name="silurian_variant_2_2" formatted="false">21%</string>
     <string name="silurian_variant_2_3" formatted="false">5%</string>
     <string name="silurian_variant_2_4" formatted="false">30%</string>
@@ -2368,15 +2368,15 @@
 
     <string name="devonian_question_1_image">item_devonian</string>
     <string name="devonian_question_1">Какова была средняя температура в девонском периоде?</string>
-    <string name="devonian_variant_1_1">20 °C</string>
+    <string name="devonian_variant_1_1">21 °C</string>
     <string name="devonian_variant_1_2">10 °C</string>
     <string name="devonian_variant_1_3">35 °C</string>
     <string name="devonian_variant_1_4">4 °C</string>
 
     <string name="devonian_question_2_image">item_devonian</string>
     <string name="devonian_question_2">Каков был уровень кислорода в атмосфере в девонском периоде?</string>
-    <string name="devonian_variant_2_1" formatted="false">15%</string>
-    <string name="devonian_variant_2_2" formatted="false">21%</string>
+    <string name="devonian_variant_2_1" formatted="false">20%</string>
+    <string name="devonian_variant_2_2" formatted="false">15%</string>
     <string name="devonian_variant_2_3" formatted="false">5%</string>
     <string name="devonian_variant_2_4" formatted="false">30%</string>
 
@@ -3206,14 +3206,14 @@
 
     <string name="carboniferous_question_1_image">item_carboniferous</string>
     <string name="carboniferous_question_1">Какова была средняя температура поверхности в каменноугольном периоде?</string>
-    <string name="carboniferous_variant_1_1">14 °C</string>
+    <string name="carboniferous_variant_1_1">15 °C</string>
     <string name="carboniferous_variant_1_2">20 °C</string>
     <string name="carboniferous_variant_1_3">9 °C</string>
     <string name="carboniferous_variant_1_4">25 °C</string>
 
     <string name="carboniferous_question_2_image">item_carboniferous</string>
     <string name="carboniferous_question_2">Каков был уровень кислорода в атмосфере в каменноугольном периоде?</string>
-    <string name="carboniferous_variant_2_1" formatted="false">32,5%</string>
+    <string name="carboniferous_variant_2_1" formatted="false">30%</string>
     <string name="carboniferous_variant_2_2" formatted="false">21%</string>
     <string name="carboniferous_variant_2_3" formatted="false">15%</string>
     <string name="carboniferous_variant_2_4" formatted="false">10,5%</string>
@@ -4036,14 +4036,14 @@
 
     <string name="permian_question_1_image">item_permian</string>
     <string name="permian_question_1">Какова была средняя температура поверхности в пермском периоде?</string>
-    <string name="permian_variant_1_1">16 °C</string>
+    <string name="permian_variant_1_1">21 °C</string>
     <string name="permian_variant_1_2">25 °C</string>
     <string name="permian_variant_1_3">10 °C</string>
     <string name="permian_variant_1_4">30 °C</string>
 
     <string name="permian_question_2_image">item_permian</string>
     <string name="permian_question_2">Каков был уровень кислорода в атмосфере в пермском периоде?</string>
-    <string name="permian_variant_2_1" formatted="false">23%</string>
+    <string name="permian_variant_2_1" formatted="false">25%</string>
     <string name="permian_variant_2_2" formatted="false">35%</string>
     <string name="permian_variant_2_3" formatted="false">15%</string>
     <string name="permian_variant_2_4" formatted="false">10%</string>
@@ -4624,14 +4624,14 @@
 
     <string name="triassic_question_1_image">item_triassic</string>
     <string name="triassic_question_1">Какова была средняя температура поверхности в триасовом периоде?</string>
-    <string name="triassic_variant_1_1">17 °C</string>
-    <string name="triassic_variant_1_2">25 °C</string>
+    <string name="triassic_variant_1_1">25 °C</string>
+    <string name="triassic_variant_1_2">16 °C</string>
     <string name="triassic_variant_1_3">10 °C</string>
     <string name="triassic_variant_1_4">30 °C</string>
 
     <string name="triassic_question_2_image">item_triassic</string>
     <string name="triassic_question_2">Каков был уровень кислорода в атмосфере в триасовом периоде?</string>
-    <string name="triassic_variant_2_1" formatted="false">16%</string>
+    <string name="triassic_variant_2_1" formatted="false">15%</string>
     <string name="triassic_variant_2_2" formatted="false">21%</string>
     <string name="triassic_variant_2_3" formatted="false">10%</string>
     <string name="triassic_variant_2_4" formatted="false">30%</string>
@@ -5602,14 +5602,14 @@
 
     <string name="jurassic_question_1_image">item_jurassic</string>
     <string name="jurassic_question_1">Какова была средняя температура в юрском периоде?</string>
-    <string name="jurassic_variant_1_1">16,5 °C</string>
-    <string name="jurassic_variant_1_2">22,0 °C</string>
+    <string name="jurassic_variant_1_1">23 °C</string>
+    <string name="jurassic_variant_1_2">18 °C</string>
     <string name="jurassic_variant_1_3">12,5 °C</string>
     <string name="jurassic_variant_1_4">30,0 °C</string>
 
     <string name="jurassic_question_2_image">item_jurassic</string>
     <string name="jurassic_question_2">Каков был уровень кислорода в атмосфере в юрском периоде?</string>
-    <string name="jurassic_variant_2_1" formatted="false">26%</string>
+    <string name="jurassic_variant_2_1" formatted="false">19%</string>
     <string name="jurassic_variant_2_2" formatted="false">21%</string>
     <string name="jurassic_variant_2_3" formatted="false">15%</string>
     <string name="jurassic_variant_2_4" formatted="false">35%</string>
@@ -6698,14 +6698,14 @@
 
     <string name="cretaceous_question_1_image">item_cretaceous</string>
     <string name="cretaceous_question_1">Какова была средняя температура в меловой период?</string>
-    <string name="cretaceous_variant_1_1">18 °C</string>
+    <string name="cretaceous_variant_1_1">24 °C</string>
     <string name="cretaceous_variant_1_2">10 °C</string>
-    <string name="cretaceous_variant_1_3">25 °C</string>
+    <string name="cretaceous_variant_1_3">15 °C</string>
     <string name="cretaceous_variant_1_4">32 °C</string>
 
     <string name="cretaceous_question_2_image">item_cretaceous</string>
     <string name="cretaceous_question_2">Какова была концентрация атмосферного кислорода в меловой период?</string>
-    <string name="cretaceous_variant_2_1" formatted="false">30%</string>
+    <string name="cretaceous_variant_2_1" formatted="false">26%</string>
     <string name="cretaceous_variant_2_2" formatted="false">15%</string>
     <string name="cretaceous_variant_2_3" formatted="false">50%</string>
     <string name="cretaceous_variant_2_4" formatted="false">5%</string>
@@ -8662,14 +8662,14 @@
 
     <string name="paleogene_question_1_image">item_paleogene</string>
     <string name="paleogene_question_1">Какова была средняя температура в палеогеновом периоде?</string>
-    <string name="paleogene_variant_1_1">18 °C</string>
+    <string name="paleogene_variant_1_1">22 °C</string>
     <string name="paleogene_variant_1_2">25 °C</string>
     <string name="paleogene_variant_1_3">12 °C</string>
     <string name="paleogene_variant_1_4">30 °C</string>
 
     <string name="paleogene_question_2_image">item_paleogene</string>
     <string name="paleogene_question_2">Каков был уровень кислорода в атмосфере в палеогене?</string>
-    <string name="paleogene_variant_2_1" formatted="false">26%</string>
+    <string name="paleogene_variant_2_1" formatted="false">23%</string>
     <string name="paleogene_variant_2_2" formatted="false">21%</string>
     <string name="paleogene_variant_2_3" formatted="false">35%</string>
     <string name="paleogene_variant_2_4" formatted="false">15%</string>
@@ -9594,7 +9594,7 @@
 
     <string name="neogene_question_1_image">item_neogene</string>
     <string name="neogene_question_1">Какова была средняя температура в неогеновом периоде?</string>
-    <string name="neogene_variant_1_1">14 °C</string>
+    <string name="neogene_variant_1_1">17 °C</string>
     <string name="neogene_variant_1_2">22 °C</string>
     <string name="neogene_variant_1_3">8 °C</string>
     <string name="neogene_variant_1_4">30 °C</string>
@@ -10244,7 +10244,7 @@
 
     <string name="quaternary_question_1_image">item_quaternary</string>
     <string name="quaternary_question_1">Какова была средняя температура в четвертичном периоде?</string>
-    <string name="quaternary_variant_1_1">14 °C</string>
+    <string name="quaternary_variant_1_1">12 °C</string>
     <string name="quaternary_variant_1_2">18 °C</string>
     <string name="quaternary_variant_1_3">9 °C</string>
     <string name="quaternary_variant_1_4">22 °C</string>

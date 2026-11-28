@@ -4,6 +4,7 @@ import com.zigis.paleontologas.features.library.data.LifeFormDatabase
 import com.zigis.paleontologas.features.library.data.PeriodDatabase
 import com.zigis.paleontologas.features.library.data.stores.LifeFormDataStore
 import com.zigis.paleontologas.features.library.data.stores.PeriodDataStore
+import com.zigis.paleontologas.features.library.managers.VideoCacheManager
 import com.zigis.paleontologas.features.library.repositories.LifeFormRepository
 import com.zigis.paleontologas.features.library.repositories.PeriodRepository
 import com.zigis.paleontologas.features.library.routing.LibraryRouter
@@ -24,6 +25,7 @@ val libraryModule = module {
 
     single { LifeFormDataStore() }
     single { PeriodDataStore() }
+    single { VideoCacheManager(androidContext(), get()) }
 
     single { PeriodDatabase.getInstance(androidContext()) }
     single { get<PeriodDatabase>().periodDao() }
@@ -34,6 +36,6 @@ val libraryModule = module {
     single { LifeFormRepository( get(), get()) }
 
     viewModel { TimelineViewModel(get(), get()) }
-    viewModel { GeologicalPeriodViewModel(get(), get(), get()) }
+    viewModel { GeologicalPeriodViewModel(get(), get(), get(), get(), get()) }
     viewModel { LifeFormViewModel(get(), get()) }
 }
