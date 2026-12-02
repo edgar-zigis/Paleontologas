@@ -205,29 +205,35 @@ private fun getAboutBottomText(context: Context): AnnotatedString {
 
         listOf(
             context.getString(R.string.app_contributor_12)
-        ).forEach {
-            addStyle(
-                style = SpanStyle(
-                    fontWeight = FontWeight.Bold
-                ),
-                start = str.indexOf(it),
-                end = str.indexOf(it) + it.length
-            )
+        ).forEach { contributor ->
+            val start = str.indexOf(contributor)
+            if (start >= 0) {
+                addStyle(
+                    style = SpanStyle(
+                        fontWeight = FontWeight.Bold
+                    ),
+                    start = start,
+                    end = start + contributor.length
+                )
+            }
         }
 
-        context.getString(R.string.contact_email).let {
-            addStyle(
-                style = SpanStyle(
-                    fontStyle = FontStyle.Italic
-                ),
-                start = str.indexOf(it),
-                end = str.indexOf(it) + it.length
-            )
-            addLink(
-                LinkAnnotation.Url("mailto:edgar.zigis@gmail.com"),
-                start = str.indexOf(it),
-                end = str.indexOf(it) + it.length
-            )
+        context.getString(R.string.contact_email).let { email ->
+            val start = str.indexOf(email)
+            if (start >= 0) {
+                addStyle(
+                    style = SpanStyle(
+                        fontStyle = FontStyle.Italic
+                    ),
+                    start = start,
+                    end = start + email.length
+                )
+                addLink(
+                    LinkAnnotation.Url("mailto:$email"),
+                    start = start,
+                    end = start + email.length
+                )
+            }
         }
     }
 }
