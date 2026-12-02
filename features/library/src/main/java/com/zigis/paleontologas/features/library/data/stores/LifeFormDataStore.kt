@@ -103,7 +103,7 @@ class LifeFormDataStore : LifeFormDataStoreInterface {
                 additionalArtworkAuthor = null,
                 titleSlug = "proterozoic_grypania_spiralis",
                 descriptionSlug = "proterozoic_grypania_spiralis_description",
-                timeScale = "1870.0-600.0",
+                timeScale = "1870.0-550.0",
                 order = 1
             ),
             DTO(
@@ -115,19 +115,19 @@ class LifeFormDataStore : LifeFormDataStoreInterface {
                 additionalArtworkAuthor = null,
                 titleSlug = "proterozoic_bangiomorpha_pubescens",
                 descriptionSlug = "proterozoic_bangiomorpha_pubescens_description",
-                timeScale = "1200.0-?",
+                timeScale = "1050.0-?",
                 order = 2
             ),
             DTO(
-                id = 126,
-                thumbnailId = "item_proterozoic_dickinsonia_thumb",
-                artworkId = "item_proterozoic_dickinsonia",
-                artworkAuthor = "John Sibbick",
-                additionalArtworkId = "item_proterozoic_dickinsonia_info",
+                id = 128,
+                thumbnailId = "item_proterozoic_charnia_thumb",
+                artworkId = "item_proterozoic_charnia",
+                artworkAuthor = "Marko Georgievski",
+                additionalArtworkId = "item_proterozoic_charnia_info",
                 additionalArtworkAuthor = null,
-                titleSlug = "proterozoic_dickinsonia",
-                descriptionSlug = "proterozoic_dickinsonia_description",
-                timeScale = "635.0-542.0",
+                titleSlug = "proterozoic_charnia",
+                descriptionSlug = "proterozoic_charnia_description",
+                timeScale = "574.0-550.0",
                 order = 3
             ),
             DTO(
@@ -139,44 +139,32 @@ class LifeFormDataStore : LifeFormDataStoreInterface {
                 additionalArtworkAuthor = null,
                 titleSlug = "proterozoic_nemiana_simplex",
                 descriptionSlug = "proterozoic_nemiana_simplex_description",
-                timeScale = "635.0-542.0",
+                timeScale = "560.0-540.0",
                 order = 4
             ),
             DTO(
-                id = 125,
-                thumbnailId = "item_proterozoic_tribrachidium_heraldicum_thumb",
-                artworkId = "item_proterozoic_tribrachidium_heraldicum",
-                artworkAuthor = null,
-                additionalArtworkId = "item_proterozoic_tribrachidium_heraldicum_info",
+                id = 137,
+                thumbnailId = "item_proterozoic_kimberella_thumb",
+                artworkId = "item_proterozoic_kimberella",
+                artworkAuthor = "Oleg Kuznetsov",
+                additionalArtworkId = "item_proterozoic_kimberella_info",
                 additionalArtworkAuthor = null,
-                titleSlug = "proterozoic_tribrachidium_heraldicum",
-                descriptionSlug = "proterozoic_tribrachidium_heraldicum_description",
-                timeScale = "635.0-542.0",
+                titleSlug = "proterozoic_kimberella",
+                descriptionSlug = "proterozoic_kimberella_description",
+                timeScale = "558.0-555.0",
                 order = 5
             ),
             DTO(
-                id = 127,
-                thumbnailId = "item_proterozoic_cloudina_thumb",
-                artworkId = "item_proterozoic_cloudina",
-                artworkAuthor = null,
-                additionalArtworkId = "item_proterozoic_cloudina_info",
+                id = 126,
+                thumbnailId = "item_proterozoic_dickinsonia_thumb",
+                artworkId = "item_proterozoic_dickinsonia",
+                artworkAuthor = "John Sibbick",
+                additionalArtworkId = "item_proterozoic_dickinsonia_info",
                 additionalArtworkAuthor = null,
-                titleSlug = "proterozoic_cloudina",
-                descriptionSlug = "proterozoic_cloudina_description",
-                timeScale = "635.0-505.0",
+                titleSlug = "proterozoic_dickinsonia",
+                descriptionSlug = "proterozoic_dickinsonia_description",
+                timeScale = "558.0-550.0",
                 order = 6
-            ),
-            DTO(
-                id = 128,
-                thumbnailId = "item_proterozoic_charnia_thumb",
-                artworkId = "item_proterozoic_charnia",
-                artworkAuthor = "Marko Georgievski",
-                additionalArtworkId = "item_proterozoic_charnia_info",
-                additionalArtworkAuthor = null,
-                titleSlug = "proterozoic_charnia",
-                descriptionSlug = "proterozoic_charnia_description",
-                timeScale = "580.0-542.0",
-                order = 7
             ),
             DTO(
                 id = 136,
@@ -188,19 +176,19 @@ class LifeFormDataStore : LifeFormDataStoreInterface {
                 titleSlug = "proterozoic_spriggina",
                 descriptionSlug = "proterozoic_spriggina_description",
                 timeScale = "555.0-550.0",
-                order = 8
+                order = 7
             ),
             DTO(
-                id = 137,
-                thumbnailId = "item_proterozoic_kimberella_thumb",
-                artworkId = "item_proterozoic_kimberella",
-                artworkAuthor = "Oleg Kuznetsov",
-                additionalArtworkId = "item_proterozoic_kimberella_info",
+                id = 125,
+                thumbnailId = "item_proterozoic_tribrachidium_heraldicum_thumb",
+                artworkId = "item_proterozoic_tribrachidium_heraldicum",
+                artworkAuthor = null,
+                additionalArtworkId = "item_proterozoic_tribrachidium_heraldicum_info",
                 additionalArtworkAuthor = null,
-                titleSlug = "proterozoic_kimberella",
-                descriptionSlug = "proterozoic_kimberella_description",
-                timeScale = "555.0-550.0",
-                order = 9
+                titleSlug = "proterozoic_tribrachidium_heraldicum",
+                descriptionSlug = "proterozoic_tribrachidium_heraldicum_description",
+                timeScale = "555.0-542.0",
+                order = 8
             ),
             DTO(
                 id = 138,
@@ -211,7 +199,19 @@ class LifeFormDataStore : LifeFormDataStoreInterface {
                 additionalArtworkAuthor = null,
                 titleSlug = "proterozoic_rangea",
                 descriptionSlug = "proterozoic_rangea_description",
-                timeScale = "550.0-542.0",
+                timeScale = "555.0-541.0",
+                order = 9
+            ),
+            DTO(
+                id = 127,
+                thumbnailId = "item_proterozoic_cloudina_thumb",
+                artworkId = "item_proterozoic_cloudina",
+                artworkAuthor = null,
+                additionalArtworkId = "item_proterozoic_cloudina_info",
+                additionalArtworkAuthor = null,
+                titleSlug = "proterozoic_cloudina",
+                descriptionSlug = "proterozoic_cloudina_description",
+                timeScale = "550.0-538.8",
                 order = 10
             )
         )
@@ -240,20 +240,8 @@ class LifeFormDataStore : LifeFormDataStoreInterface {
                 additionalArtworkAuthor = null,
                 titleSlug = "cambrian_foraminifera",
                 descriptionSlug = "cambrian_foraminifera_description",
-                timeScale = "538.0-0",
+                timeScale = "535.0-0",
                 order = 2
-            ),
-            DTO(
-                id = 9,
-                thumbnailId = "item_cambrian_conodonta_thumb",
-                artworkId = "item_cambrian_conodonta",
-                artworkAuthor = null,
-                additionalArtworkId = "item_cambrian_conodonta_info",
-                additionalArtworkAuthor = null,
-                titleSlug = "cambrian_conodonta",
-                descriptionSlug = "cambrian_conodonta_description",
-                timeScale = "530.0-171.6",
-                order = 3
             ),
             DTO(
                 id = 8,
@@ -264,7 +252,19 @@ class LifeFormDataStore : LifeFormDataStoreInterface {
                 additionalArtworkAuthor = null,
                 titleSlug = "cambrian_archaeocyatha",
                 descriptionSlug = "cambrian_archaeocyatha_description",
-                timeScale = "525.0-505.0",
+                timeScale = "525.0-510.0",
+                order = 3
+            ),
+            DTO(
+                id = 10,
+                thumbnailId = "item_cambrian_trilobita_thumb",
+                artworkId = "item_cambrian_trilobita",
+                artworkAuthor = null,
+                additionalArtworkId = "item_cambrian_trilobita_info",
+                additionalArtworkAuthor = null,
+                titleSlug = "cambrian_trilobita",
+                descriptionSlug = "cambrian_trilobita_description",
+                timeScale = "521.0-251.9",
                 order = 4
             ),
             DTO(
@@ -276,20 +276,8 @@ class LifeFormDataStore : LifeFormDataStoreInterface {
                 additionalArtworkAuthor = null,
                 titleSlug = "cambrian_omnidens",
                 descriptionSlug = "cambrian_omnidens_description",
-                timeScale = "521.0-509.0",
+                timeScale = "520.0-518.0",
                 order = 5
-            ),
-            DTO(
-                id = 10,
-                thumbnailId = "item_cambrian_trilobita_thumb",
-                artworkId = "item_cambrian_trilobita",
-                artworkAuthor = null,
-                additionalArtworkId = "item_cambrian_trilobita_info",
-                additionalArtworkAuthor = null,
-                titleSlug = "cambrian_trilobita",
-                descriptionSlug = "cambrian_trilobita_description",
-                timeScale = "521.0-252.6",
-                order = 6
             ),
             DTO(
                 id = 11,
@@ -300,32 +288,8 @@ class LifeFormDataStore : LifeFormDataStoreInterface {
                 additionalArtworkAuthor = null,
                 titleSlug = "cambrian_myllokunmingia",
                 descriptionSlug = "cambrian_myllokunmingia_description",
-                timeScale = "520.0-516.0",
-                order = 7
-            ),
-            DTO(
-                id = 12,
-                thumbnailId = "item_cambrian_wiwaxia_thumb",
-                artworkId = "item_cambrian_wiwaxia",
-                artworkAuthor = "Tiko",
-                additionalArtworkId = "item_cambrian_wiwaxia_info",
-                additionalArtworkAuthor = null,
-                titleSlug = "cambrian_wiwaxia",
-                descriptionSlug = "cambrian_wiwaxia_description",
-                timeScale = "520.0-505.0",
-                order = 8
-            ),
-            DTO(
-                id = 13,
-                thumbnailId = "item_cambrian_anomalocaris_thumb",
-                artworkId = "item_cambrian_anomalocaris",
-                artworkAuthor = "Quade Paul",
-                additionalArtworkId = "item_cambrian_anomalocaris_info",
-                additionalArtworkAuthor = null,
-                titleSlug = "cambrian_anomalocaris",
-                descriptionSlug = "cambrian_anomalocaris_description",
-                timeScale = "520.0-499.0",
-                order = 9
+                timeScale = "518.0-516.0",
+                order = 6
             ),
             DTO(
                 id = 6,
@@ -336,32 +300,32 @@ class LifeFormDataStore : LifeFormDataStoreInterface {
                 additionalArtworkAuthor = null,
                 titleSlug = "cambrian_hallucigenia",
                 descriptionSlug = "cambrian_hallucigenia_description",
-                timeScale = "516.0-505.0",
-                order = 10
+                timeScale = "518.0-508.0",
+                order = 7
             ),
             DTO(
-                id = 14,
-                thumbnailId = "item_cambrian_pikaia_thumb",
-                artworkId = "item_cambrian_pikaia",
-                artworkAuthor = null,
-                additionalArtworkId = "item_cambrian_pikaia_info",
+                id = 13,
+                thumbnailId = "item_cambrian_anomalocaris_thumb",
+                artworkId = "item_cambrian_anomalocaris",
+                artworkAuthor = "Quade Paul",
+                additionalArtworkId = "item_cambrian_anomalocaris_info",
                 additionalArtworkAuthor = null,
-                titleSlug = "cambrian_pikaia",
-                descriptionSlug = "cambrian_pikaia_description",
-                timeScale = "513.0-505.0",
-                order = 11
+                titleSlug = "cambrian_anomalocaris",
+                descriptionSlug = "cambrian_anomalocaris_description",
+                timeScale = "518.0-505.0",
+                order = 8
             ),
             DTO(
-                id = 15,
-                thumbnailId = "item_cambrian_opabinia_thumb",
-                artworkId = "item_cambrian_opabinia",
-                artworkAuthor = null,
-                additionalArtworkId = "item_cambrian_opabinia_info",
+                id = 12,
+                thumbnailId = "item_cambrian_wiwaxia_thumb",
+                artworkId = "item_cambrian_wiwaxia",
+                artworkAuthor = "Tiko",
+                additionalArtworkId = "item_cambrian_wiwaxia_info",
                 additionalArtworkAuthor = null,
-                titleSlug = "cambrian_opabinia",
-                descriptionSlug = "cambrian_opabinia_description",
-                timeScale = "513.0-505.0",
-                order = 12
+                titleSlug = "cambrian_wiwaxia",
+                descriptionSlug = "cambrian_wiwaxia_description",
+                timeScale = "518.0-505.0",
+                order = 9
             ),
             DTO(
                 id = 16,
@@ -372,8 +336,32 @@ class LifeFormDataStore : LifeFormDataStoreInterface {
                 additionalArtworkAuthor = null,
                 titleSlug = "cambrian_marrella",
                 descriptionSlug = "cambrian_marrella_description",
-                timeScale = "513.0-505.0",
-                order = 13
+                timeScale = "508.0-505.0",
+                order = 10
+            ),
+            DTO(
+                id = 15,
+                thumbnailId = "item_cambrian_opabinia_thumb",
+                artworkId = "item_cambrian_opabinia",
+                artworkAuthor = null,
+                additionalArtworkId = "item_cambrian_opabinia_info",
+                additionalArtworkAuthor = null,
+                titleSlug = "cambrian_opabinia",
+                descriptionSlug = "cambrian_opabinia_description",
+                timeScale = "508.0-505.0",
+                order = 11
+            ),
+            DTO(
+                id = 14,
+                thumbnailId = "item_cambrian_pikaia_thumb",
+                artworkId = "item_cambrian_pikaia",
+                artworkAuthor = null,
+                additionalArtworkId = "item_cambrian_pikaia_info",
+                additionalArtworkAuthor = null,
+                titleSlug = "cambrian_pikaia",
+                descriptionSlug = "cambrian_pikaia_description",
+                timeScale = "508.0-505.0",
+                order = 12
             ),
             DTO(
                 id = 131,
@@ -385,6 +373,18 @@ class LifeFormDataStore : LifeFormDataStoreInterface {
                 titleSlug = "cambrian_nectocaris",
                 descriptionSlug = "cambrian_nectocaris_description",
                 timeScale = "508.0-497.0",
+                order = 13
+            ),
+            DTO(
+                id = 9,
+                thumbnailId = "item_cambrian_conodonta_thumb",
+                artworkId = "item_cambrian_conodonta",
+                artworkAuthor = null,
+                additionalArtworkId = "item_cambrian_conodonta_info",
+                additionalArtworkAuthor = null,
+                titleSlug = "cambrian_conodonta",
+                descriptionSlug = "cambrian_conodonta_description",
+                timeScale = "500.0-201.0",
                 order = 14
             )
         )
@@ -393,15 +393,15 @@ class LifeFormDataStore : LifeFormDataStoreInterface {
     private fun getOrdovicianLifeForms(): List<DTO> {
         return listOf(
             DTO(
-                id = 21,
-                thumbnailId = "item_ordovician_rugosa_thumb",
-                artworkId = "item_ordovician_rugosa",
-                artworkAuthor = null,
-                additionalArtworkId = "item_ordovician_rugosa_info",
-                additionalArtworkAuthor = null,
-                titleSlug = "ordovician_rugosa",
-                descriptionSlug = "ordovician_rugosa_description",
-                timeScale = "486.0-251.902",
+                id = 133,
+                thumbnailId = "item_ordovician_aegirocassis_thumb",
+                artworkId = "item_ordovician_aegirocassis",
+                artworkAuthor = "Gabuded",
+                additionalArtworkId = "item_ordovician_aegirocassis_info",
+                additionalArtworkAuthor = "The Natural Canvas",
+                titleSlug = "ordovician_aegirocassis",
+                descriptionSlug = "ordovician_aegirocassis_description",
+                timeScale = "480.0-470.0",
                 order = 1
             ),
             DTO(
@@ -413,20 +413,8 @@ class LifeFormDataStore : LifeFormDataStoreInterface {
                 additionalArtworkAuthor = null,
                 titleSlug = "ordovician_tabulata",
                 descriptionSlug = "ordovician_tabulata_description",
-                timeScale = "486.0-251.902",
+                timeScale = "480.0-251.9",
                 order = 2
-            ),
-            DTO(
-                id = 133,
-                thumbnailId = "item_ordovician_aegirocassis_thumb",
-                artworkId = "item_ordovician_aegirocassis",
-                artworkAuthor = "Gabuded",
-                additionalArtworkId = "item_ordovician_aegirocassis_info",
-                additionalArtworkAuthor = "The Natural Canvas",
-                titleSlug = "ordovician_aegirocassis",
-                descriptionSlug = "ordovician_aegirocassis_description",
-                timeScale = "480.0-470.0",
-                order = 3
             ),
             DTO(
                 id = 17,
@@ -438,7 +426,7 @@ class LifeFormDataStore : LifeFormDataStoreInterface {
                 titleSlug = "ordovician_orthoceras",
                 descriptionSlug = "ordovician_orthoceras_description",
                 timeScale = "471.8-458.0",
-                order = 4
+                order = 3
             ),
             DTO(
                 id = 134,
@@ -449,8 +437,8 @@ class LifeFormDataStore : LifeFormDataStoreInterface {
                 additionalArtworkAuthor = null,
                 titleSlug = "ordovician_cameroceras",
                 descriptionSlug = "ordovician_cameroceras_description",
-                timeScale = "470.0-460.0",
-                order = 5
+                timeScale = "470.0-445.0",
+                order = 4
             ),
             DTO(
                 id = 18,
@@ -462,7 +450,7 @@ class LifeFormDataStore : LifeFormDataStoreInterface {
                 titleSlug = "ordovician_pentecopterus",
                 descriptionSlug = "ordovician_pentecopterus_description",
                 timeScale = "467.3-458.4",
-                order = 6
+                order = 5
             ),
             DTO(
                 id = 20,
@@ -473,7 +461,19 @@ class LifeFormDataStore : LifeFormDataStoreInterface {
                 additionalArtworkAuthor = null,
                 titleSlug = "ordovician_astraspis",
                 descriptionSlug = "ordovician_astraspis_description",
-                timeScale = "467.0-443.7",
+                timeScale = "460.0-445.0",
+                order = 6
+            ),
+            DTO(
+                id = 21,
+                thumbnailId = "item_ordovician_rugosa_thumb",
+                artworkId = "item_ordovician_rugosa",
+                artworkAuthor = null,
+                additionalArtworkId = "item_ordovician_rugosa_info",
+                additionalArtworkAuthor = null,
+                titleSlug = "ordovician_rugosa",
+                descriptionSlug = "ordovician_rugosa_description",
+                timeScale = "460.0-251.9",
                 order = 7
             ),
             DTO(
@@ -485,7 +485,7 @@ class LifeFormDataStore : LifeFormDataStoreInterface {
                 additionalArtworkAuthor = null,
                 titleSlug = "ordovician_sacabambaspis",
                 descriptionSlug = "ordovician_sacabambaspis_description",
-                timeScale = "466.0-449.5",
+                timeScale = "455.0-449.5",
                 order = 8
             )
         )
@@ -493,6 +493,30 @@ class LifeFormDataStore : LifeFormDataStoreInterface {
 
     private fun getSilurianLifeForms(): List<DTO> {
         return listOf(
+            DTO(
+                id = 27,
+                thumbnailId = "item_silurian_acanthodii_thumb",
+                artworkId = "item_silurian_acanthodii",
+                artworkAuthor = "Mikhail Tichonov",
+                additionalArtworkId = "item_silurian_acanthodii_info",
+                additionalArtworkAuthor = null,
+                titleSlug = "silurian_acanthodii",
+                descriptionSlug = "silurian_acanthodii_description",
+                timeScale = "439.0-275.0",
+                order = 1
+            ),
+            DTO(
+                id = 25,
+                thumbnailId = "item_silurian_cooksonia_thumb",
+                artworkId = "item_silurian_cooksonia",
+                artworkAuthor = "Richard Bizley",
+                additionalArtworkId = "item_silurian_cooksonia_info",
+                additionalArtworkAuthor = null,
+                titleSlug = "silurian_cooksonia",
+                descriptionSlug = "silurian_cooksonia_description",
+                timeScale = "432.9-393.7",
+                order = 2
+            ),
             DTO(
                 id = 23,
                 thumbnailId = "item_silurian_eurypterus_thumb",
@@ -503,7 +527,7 @@ class LifeFormDataStore : LifeFormDataStoreInterface {
                 titleSlug = "silurian_eurypterus",
                 descriptionSlug = "silurian_eurypterus_description",
                 timeScale = "432.0-418.1",
-                order = 1
+                order = 3
             ),
             DTO(
                 id = 24,
@@ -515,7 +539,7 @@ class LifeFormDataStore : LifeFormDataStoreInterface {
                 titleSlug = "silurian_pneumodesmus",
                 descriptionSlug = "silurian_pneumodesmus_description",
                 timeScale = "428.2-412.3",
-                order = 2
+                order = 4
             ),
             DTO(
                 id = 179,
@@ -527,7 +551,7 @@ class LifeFormDataStore : LifeFormDataStoreInterface {
                 titleSlug = "silurian_pterygotus",
                 descriptionSlug = "silurian_pterygotus_description",
                 timeScale = "428.0-372.2",
-                order = 3
+                order = 5
             ),
             DTO(
                 id = 29,
@@ -539,7 +563,7 @@ class LifeFormDataStore : LifeFormDataStoreInterface {
                 titleSlug = "silurian_prototaxites",
                 descriptionSlug = "silurian_prototaxites_description",
                 timeScale = "426.2-360.7",
-                order = 4
+                order = 6
             ),
             DTO(
                 id = 28,
@@ -550,8 +574,8 @@ class LifeFormDataStore : LifeFormDataStoreInterface {
                 additionalArtworkAuthor = null,
                 titleSlug = "silurian_entelognathus",
                 descriptionSlug = "silurian_entelognathus_description",
-                timeScale = "424.0-419.0",
-                order = 5
+                timeScale = "423.0-419.0",
+                order = 7
             ),
             DTO(
                 id = 26,
@@ -562,31 +586,7 @@ class LifeFormDataStore : LifeFormDataStoreInterface {
                 additionalArtworkAuthor = null,
                 titleSlug = "silurian_baragwanathia",
                 descriptionSlug = "silurian_baragwanathia_description",
-                timeScale = "422.9-391.9",
-                order = 6
-            ),
-            DTO(
-                id = 25,
-                thumbnailId = "item_silurian_cooksonia_thumb",
-                artworkId = "item_silurian_cooksonia",
-                artworkAuthor = "Simona Warmer",
-                additionalArtworkId = "item_silurian_cooksonia_info",
-                additionalArtworkAuthor = null,
-                titleSlug = "silurian_cooksonia",
-                descriptionSlug = "silurian_cooksonia_description",
-                timeScale = "422.9-383.7",
-                order = 7
-            ),
-            DTO(
-                id = 27,
-                thumbnailId = "item_silurian_acanthodii_thumb",
-                artworkId = "item_silurian_acanthodii",
-                artworkAuthor = "Mikhail Tichonov",
-                additionalArtworkId = "item_silurian_acanthodii_info",
-                additionalArtworkAuthor = null,
-                titleSlug = "silurian_acanthodii",
-                descriptionSlug = "silurian_acanthodii_description",
-                timeScale = "422.9-298.9",
+                timeScale = "423.0-393.7",
                 order = 8
             )
         )
@@ -663,7 +663,7 @@ class LifeFormDataStore : LifeFormDataStoreInterface {
                 additionalArtworkAuthor = null,
                 titleSlug = "devonian_bothriolepis",
                 descriptionSlug = "devonian_bothriolepis_description",
-                timeScale = "387.0-360.7",
+                timeScale = "387.0-358.9",
                 order = 6
             ),
             DTO(
@@ -735,7 +735,7 @@ class LifeFormDataStore : LifeFormDataStoreInterface {
                 additionalArtworkAuthor = null,
                 titleSlug = "devonian_dunkleosteus",
                 descriptionSlug = "devonian_dunkleosteus_description",
-                timeScale = "382.0-358.0",
+                timeScale = "382.0-358.9",
                 order = 12
             ),
             DTO(
@@ -843,7 +843,7 @@ class LifeFormDataStore : LifeFormDataStoreInterface {
                 id = 44,
                 thumbnailId = "item_carboniferous_pederpes_thumb",
                 artworkId = "item_carboniferous_pederpes",
-                artworkAuthor = null,
+                artworkAuthor = "NtvTiko",
                 additionalArtworkId = "item_carboniferous_pederpes_info",
                 additionalArtworkAuthor = null,
                 titleSlug = "carboniferous_pederpes",

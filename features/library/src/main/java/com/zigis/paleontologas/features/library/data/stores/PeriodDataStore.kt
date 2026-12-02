@@ -39,7 +39,7 @@ class PeriodDataStore : PeriodDataStoreProtocol {
             titleSlug = "hadean",
             shortDescriptionSlug = "hadean_short_description",
             descriptionSlug = "hadean_description",
-            timeScale = "4560-4000",
+            timeScale = "4560-4003",
             environmentSlug = "hadean_physics",
             additionalTitleSlug = "hadean_additional_title",
             additionalDescriptionSlug = "hadean_additional",
@@ -57,7 +57,7 @@ class PeriodDataStore : PeriodDataStoreProtocol {
                 atmosphericOxygen = listOf(0.0, 0.0005)
             ),
             latePartCharacteristics = PeriodCharacteristics(
-                startInMillionYears = 4200.0, endInMillionYears = 4000.0,
+                startInMillionYears = 4200.0, endInMillionYears = 4003.0,
                 tropicalSeaSurfaceTemperature = listOf(70.0, 40.0),
                 globalMeanTemperature = listOf(50.0, 30.0, 20.0),
                 atmosphericOxygen = listOf(0.0005, 0.001)
@@ -73,13 +73,13 @@ class PeriodDataStore : PeriodDataStoreProtocol {
             titleSlug = "archean",
             shortDescriptionSlug = "archean_short_description",
             descriptionSlug = "archean_description",
-            timeScale = "4000-2500",
+            timeScale = "4003-2500",
             environmentSlug = "archean_physics",
             additionalTitleSlug = "archean_additional_title",
             additionalDescriptionSlug = "archean_additional",
             lifeFormDescriptionSlug = "archean_life_forms",
             earlyPartCharacteristics = PeriodCharacteristics(
-                startInMillionYears = 4000.0, endInMillionYears = 3600.0,
+                startInMillionYears = 4003.0, endInMillionYears = 3600.0,
                 tropicalSeaSurfaceTemperature = listOf(42.0, 37.0), globalMeanTemperature = listOf(32.0, 28.0),
                 atmosphericOxygen = listOf(0.0, 0.0)
             ),

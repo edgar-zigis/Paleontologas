@@ -129,7 +129,7 @@ private fun ToggleableItem(
 ) {
     ConstraintLayout(modifier = Modifier
         .fillMaxWidth()
-        .height(56.dp)
+        .height(60.dp)
         .debouncedClickable {
             onToggle(!isEnabled)
         }
@@ -202,7 +202,7 @@ private fun ClickableItem(
 ) {
     ConstraintLayout(modifier = Modifier
         .fillMaxWidth()
-        .height(56.dp)
+        .height(60.dp)
         .debouncedClickable {
             onClick.invoke()
         }

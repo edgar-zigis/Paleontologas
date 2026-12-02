@@ -38,7 +38,7 @@ fun LanguageListItemView(
 
     Row(modifier = Modifier
         .fillMaxWidth()
-        .height(56.dp)
+        .height(60.dp)
         .background(
             color = ApplicationTheme.colors.backgroundSecondary.copy(
                 alpha = if (isSelected) 0.08f else 0f
