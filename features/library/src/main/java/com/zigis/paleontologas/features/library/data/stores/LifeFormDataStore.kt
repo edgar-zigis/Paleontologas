@@ -119,6 +119,18 @@ class LifeFormDataStore : LifeFormDataStoreInterface {
                 order = 2
             ),
             DTO(
+                id = 243,
+                thumbnailId = "item_proterozoic_bicellum_brasieri_thumb",
+                artworkId = "item_proterozoic_bicellum_brasieri",
+                artworkAuthor = null,
+                additionalArtworkId = "item_proterozoic_bicellum_brasieri_info",
+                additionalArtworkAuthor = null,
+                titleSlug = "proterozoic_bicellum_brasieri",
+                descriptionSlug = "proterozoic_bicellum_brasieri_description",
+                timeScale = "1000.0-?",
+                order = 3
+            ),
+            DTO(
                 id = 128,
                 thumbnailId = "item_proterozoic_charnia_thumb",
                 artworkId = "item_proterozoic_charnia",
@@ -128,7 +140,43 @@ class LifeFormDataStore : LifeFormDataStoreInterface {
                 titleSlug = "proterozoic_charnia",
                 descriptionSlug = "proterozoic_charnia_description",
                 timeScale = "574.0-550.0",
-                order = 3
+                order = 4
+            ),
+            DTO(
+                id = 244,
+                thumbnailId = "item_proterozoic_quaestio_simpsonorum_thumb",
+                artworkId = "item_proterozoic_quaestio_simpsonorum",
+                artworkAuthor = "Walker C. Weyland",
+                additionalArtworkId = "item_proterozoic_quaestio_simpsonorum_info",
+                additionalArtworkAuthor = null,
+                titleSlug = "proterozoic_quaestio_simpsonorum",
+                descriptionSlug = "proterozoic_quaestio_simpsonorum_description",
+                timeScale = "565.0-550.0",
+                order = 5
+            ),
+            DTO(
+                id = 245,
+                thumbnailId = "item_proterozoic_ikaria_wariootia_thumb",
+                artworkId = "item_proterozoic_ikaria_wariootia",
+                artworkAuthor = null,
+                additionalArtworkId = "item_proterozoic_ikaria_wariootia_info",
+                additionalArtworkAuthor = null,
+                titleSlug = "proterozoic_ikaria_wariootia",
+                descriptionSlug = "proterozoic_ikaria_wariootia_description",
+                timeScale = "560.0-555.0",
+                order = 6
+            ),
+            DTO(
+                id = 246,
+                thumbnailId = "item_proterozoic_uncus_dzaugisi_thumb",
+                artworkId = "item_proterozoic_uncus_dzaugisi",
+                artworkAuthor = null,
+                additionalArtworkId = "item_proterozoic_uncus_dzaugisi_info",
+                additionalArtworkAuthor = null,
+                titleSlug = "proterozoic_uncus_dzaugisi",
+                descriptionSlug = "proterozoic_uncus_dzaugisi_description",
+                timeScale = "560.0-550.0",
+                order = 7
             ),
             DTO(
                 id = 124,
@@ -140,7 +188,7 @@ class LifeFormDataStore : LifeFormDataStoreInterface {
                 titleSlug = "proterozoic_nemiana_simplex",
                 descriptionSlug = "proterozoic_nemiana_simplex_description",
                 timeScale = "560.0-540.0",
-                order = 4
+                order = 8
             ),
             DTO(
                 id = 137,
@@ -152,7 +200,7 @@ class LifeFormDataStore : LifeFormDataStoreInterface {
                 titleSlug = "proterozoic_kimberella",
                 descriptionSlug = "proterozoic_kimberella_description",
                 timeScale = "558.0-555.0",
-                order = 5
+                order = 9
             ),
             DTO(
                 id = 126,
@@ -164,7 +212,7 @@ class LifeFormDataStore : LifeFormDataStoreInterface {
                 titleSlug = "proterozoic_dickinsonia",
                 descriptionSlug = "proterozoic_dickinsonia_description",
                 timeScale = "558.0-550.0",
-                order = 6
+                order = 10
             ),
             DTO(
                 id = 136,
@@ -176,7 +224,7 @@ class LifeFormDataStore : LifeFormDataStoreInterface {
                 titleSlug = "proterozoic_spriggina",
                 descriptionSlug = "proterozoic_spriggina_description",
                 timeScale = "555.0-550.0",
-                order = 7
+                order = 11
             ),
             DTO(
                 id = 125,
@@ -188,7 +236,7 @@ class LifeFormDataStore : LifeFormDataStoreInterface {
                 titleSlug = "proterozoic_tribrachidium_heraldicum",
                 descriptionSlug = "proterozoic_tribrachidium_heraldicum_description",
                 timeScale = "555.0-542.0",
-                order = 8
+                order = 12
             ),
             DTO(
                 id = 138,
@@ -200,7 +248,7 @@ class LifeFormDataStore : LifeFormDataStoreInterface {
                 titleSlug = "proterozoic_rangea",
                 descriptionSlug = "proterozoic_rangea_description",
                 timeScale = "555.0-541.0",
-                order = 9
+                order = 13
             ),
             DTO(
                 id = 127,
@@ -212,7 +260,7 @@ class LifeFormDataStore : LifeFormDataStoreInterface {
                 titleSlug = "proterozoic_cloudina",
                 descriptionSlug = "proterozoic_cloudina_description",
                 timeScale = "550.0-538.8",
-                order = 10
+                order = 14
             )
         )
     }
@@ -268,6 +316,18 @@ class LifeFormDataStore : LifeFormDataStoreInterface {
                 order = 4
             ),
             DTO(
+                id = 248,
+                thumbnailId = "item_cambrian_dayingomelission_hexaclitia_thumb",
+                artworkId = "item_cambrian_dayingomelission_hexaclitia",
+                artworkAuthor = "Zhifei Zhang",
+                additionalArtworkId = "item_cambrian_dayingomelission_hexaclitia_info",
+                additionalArtworkAuthor = null,
+                titleSlug = "cambrian_dayingomelission_hexaclitia",
+                descriptionSlug = "cambrian_dayingomelission_hexaclitia_description",
+                timeScale = "520.0-518.0",
+                order = 5
+            ),
+            DTO(
                 id = 132,
                 thumbnailId = "item_cambrian_omnidens_thumb",
                 artworkId = "item_cambrian_omnidens",
@@ -277,7 +337,19 @@ class LifeFormDataStore : LifeFormDataStoreInterface {
                 titleSlug = "cambrian_omnidens",
                 descriptionSlug = "cambrian_omnidens_description",
                 timeScale = "520.0-518.0",
-                order = 5
+                order = 6
+            ),
+            DTO(
+                id = 249,
+                thumbnailId = "item_cambrian_timorebestia_koprii_thumb",
+                artworkId = "item_cambrian_timorebestia_koprii",
+                artworkAuthor = "Robert Nicholls",
+                additionalArtworkId = "item_cambrian_timorebestia_koprii_info",
+                additionalArtworkAuthor = null,
+                titleSlug = "cambrian_timorebestia_koprii",
+                descriptionSlug = "cambrian_timorebestia_koprii_description",
+                timeScale = "520.0-518.0",
+                order = 7
             ),
             DTO(
                 id = 11,
@@ -289,7 +361,7 @@ class LifeFormDataStore : LifeFormDataStoreInterface {
                 titleSlug = "cambrian_myllokunmingia",
                 descriptionSlug = "cambrian_myllokunmingia_description",
                 timeScale = "518.0-516.0",
-                order = 6
+                order = 8
             ),
             DTO(
                 id = 6,
@@ -301,7 +373,19 @@ class LifeFormDataStore : LifeFormDataStoreInterface {
                 titleSlug = "cambrian_hallucigenia",
                 descriptionSlug = "cambrian_hallucigenia_description",
                 timeScale = "518.0-508.0",
-                order = 7
+                order = 9
+            ),
+            DTO(
+                id = 250,
+                thumbnailId = "item_cambrian_titanokorys_gainesi_thumb",
+                artworkId = "item_cambrian_titanokorys_gainesi",
+                artworkAuthor = null,
+                additionalArtworkId = "item_cambrian_titanokorys_gainesi_info",
+                additionalArtworkAuthor = null,
+                titleSlug = "cambrian_titanokorys_gainesi",
+                descriptionSlug = "cambrian_titanokorys_gainesi_description",
+                timeScale = "508.0-506.0",
+                order = 10
             ),
             DTO(
                 id = 13,
@@ -313,7 +397,7 @@ class LifeFormDataStore : LifeFormDataStoreInterface {
                 titleSlug = "cambrian_anomalocaris",
                 descriptionSlug = "cambrian_anomalocaris_description",
                 timeScale = "518.0-505.0",
-                order = 8
+                order = 11
             ),
             DTO(
                 id = 12,
@@ -325,7 +409,19 @@ class LifeFormDataStore : LifeFormDataStoreInterface {
                 titleSlug = "cambrian_wiwaxia",
                 descriptionSlug = "cambrian_wiwaxia_description",
                 timeScale = "518.0-505.0",
-                order = 9
+                order = 12
+            ),
+            DTO(
+                id = 247,
+                thumbnailId = "item_cambrian_burgessomedusa_phasmiformis_thumb",
+                artworkId = "item_cambrian_burgessomedusa_phasmiformis",
+                artworkAuthor = "Prehistorica CM",
+                additionalArtworkId = "item_cambrian_burgessomedusa_phasmiformis_info",
+                additionalArtworkAuthor = null,
+                titleSlug = "cambrian_burgessomedusa_phasmiformis",
+                descriptionSlug = "cambrian_burgessomedusa_phasmiformis_description",
+                timeScale = "508.0-505.0",
+                order = 13
             ),
             DTO(
                 id = 16,
@@ -337,7 +433,7 @@ class LifeFormDataStore : LifeFormDataStoreInterface {
                 titleSlug = "cambrian_marrella",
                 descriptionSlug = "cambrian_marrella_description",
                 timeScale = "508.0-505.0",
-                order = 10
+                order = 14
             ),
             DTO(
                 id = 15,
@@ -349,7 +445,7 @@ class LifeFormDataStore : LifeFormDataStoreInterface {
                 titleSlug = "cambrian_opabinia",
                 descriptionSlug = "cambrian_opabinia_description",
                 timeScale = "508.0-505.0",
-                order = 11
+                order = 15
             ),
             DTO(
                 id = 14,
@@ -361,7 +457,7 @@ class LifeFormDataStore : LifeFormDataStoreInterface {
                 titleSlug = "cambrian_pikaia",
                 descriptionSlug = "cambrian_pikaia_description",
                 timeScale = "508.0-505.0",
-                order = 12
+                order = 16
             ),
             DTO(
                 id = 131,
@@ -373,7 +469,7 @@ class LifeFormDataStore : LifeFormDataStoreInterface {
                 titleSlug = "cambrian_nectocaris",
                 descriptionSlug = "cambrian_nectocaris_description",
                 timeScale = "508.0-497.0",
-                order = 13
+                order = 17
             ),
             DTO(
                 id = 9,
@@ -385,7 +481,7 @@ class LifeFormDataStore : LifeFormDataStoreInterface {
                 titleSlug = "cambrian_conodonta",
                 descriptionSlug = "cambrian_conodonta_description",
                 timeScale = "500.0-201.0",
-                order = 14
+                order = 18
             )
         )
     }
@@ -1796,6 +1892,30 @@ class LifeFormDataStore : LifeFormDataStoreInterface {
                 order = 4
             ),
             DTO(
+                id = 241,
+                thumbnailId = "item_cretaceous_repenomamus_thumb",
+                artworkId = "item_cretaceous_repenomamus",
+                artworkAuthor = "Dani Navarro",
+                additionalArtworkId = "item_cretaceous_repenomamus_info",
+                additionalArtworkAuthor = null,
+                titleSlug = "cretaceous_repenomamus",
+                descriptionSlug = "cretaceous_repenomamus_description",
+                timeScale = "125.0-123.2",
+                order = 5
+            ),
+            DTO(
+                id = 242,
+                thumbnailId = "item_cretaceous_yutyrannus_thumb",
+                artworkId = "item_cretaceous_yutyrannus",
+                artworkAuthor = "Mark Witton",
+                additionalArtworkId = "item_cretaceous_yutyrannus_info",
+                additionalArtworkAuthor = null,
+                titleSlug = "cretaceous_yutyrannus",
+                descriptionSlug = "cretaceous_yutyrannus_description",
+                timeScale = "125.0-123.2",
+                order = 6
+            ),
+            DTO(
                 id = 230,
                 thumbnailId = "item_cretaceous_changyuraptor_thumb",
                 artworkId = "item_cretaceous_changyuraptor",
@@ -1805,7 +1925,7 @@ class LifeFormDataStore : LifeFormDataStoreInterface {
                 titleSlug = "cretaceous_changyuraptor",
                 descriptionSlug = "cretaceous_changyuraptor_description",
                 timeScale = "125.0-122.46",
-                order = 5
+                order = 7
             ),
             DTO(
                 id = 209,
@@ -1817,7 +1937,7 @@ class LifeFormDataStore : LifeFormDataStoreInterface {
                 titleSlug = "cretaceous_suchomimus",
                 descriptionSlug = "cretaceous_suchomimus_description",
                 timeScale = "125.0-100.5",
-                order = 6
+                order = 8
             ),
             DTO(
                 id = 215,
@@ -1829,7 +1949,7 @@ class LifeFormDataStore : LifeFormDataStoreInterface {
                 titleSlug = "cretaceous_kronosaurus",
                 descriptionSlug = "cretaceous_kronosaurus_description",
                 timeScale = "125.0-99.6",
-                order = 7
+                order = 9
             ),
             DTO(
                 id = 229,
@@ -1841,7 +1961,7 @@ class LifeFormDataStore : LifeFormDataStoreInterface {
                 titleSlug = "cretaceous_acrocanthosaurus",
                 descriptionSlug = "cretaceous_acrocanthosaurus_description",
                 timeScale = "125.0-99.6",
-                order = 8
+                order = 10
             ),
             DTO(
                 id = 152,
@@ -1853,7 +1973,7 @@ class LifeFormDataStore : LifeFormDataStoreInterface {
                 titleSlug = "cretaceous_nigersaurus",
                 descriptionSlug = "cretaceous_nigersaurus_description",
                 timeScale = "115.0-105.0",
-                order = 9
+                order = 11
             ),
             DTO(
                 id = 200,
@@ -1865,7 +1985,7 @@ class LifeFormDataStore : LifeFormDataStoreInterface {
                 titleSlug = "cretaceous_irritator",
                 descriptionSlug = "cretaceous_irritator_description",
                 timeScale = "113.0-100.5",
-                order = 10
+                order = 12
             ),
             DTO(
                 id = 236,
@@ -1877,7 +1997,7 @@ class LifeFormDataStore : LifeFormDataStoreInterface {
                 titleSlug = "cretaceous_tupandactylus",
                 descriptionSlug = "cretaceous_tupandactylus_description",
                 timeScale = "112.04-94.0",
-                order = 11
+                order = 13
             ),
             DTO(
                 id = 83,
@@ -1889,7 +2009,7 @@ class LifeFormDataStore : LifeFormDataStoreInterface {
                 titleSlug = "cretaceous_spinosaurus",
                 descriptionSlug = "cretaceous_spinosaurus_description",
                 timeScale = "105.0-94.0",
-                order = 12
+                order = 14
             ),
             DTO(
                 id = 205,
@@ -1901,7 +2021,7 @@ class LifeFormDataStore : LifeFormDataStoreInterface {
                 titleSlug = "cretaceous_tarbosaurus",
                 descriptionSlug = "cretaceous_tarbosaurus_description",
                 timeScale = "100.5-66.043",
-                order = 13
+                order = 15
             ),
             DTO(
                 id = 216,
@@ -1913,7 +2033,7 @@ class LifeFormDataStore : LifeFormDataStoreInterface {
                 titleSlug = "cretaceous_xiphactinus",
                 descriptionSlug = "cretaceous_xiphactinus_description",
                 timeScale = "100.5-66.043",
-                order = 14
+                order = 16
             ),
             DTO(
                 id = 80,
@@ -1925,7 +2045,7 @@ class LifeFormDataStore : LifeFormDataStoreInterface {
                 titleSlug = "cretaceous_giganotosaurus",
                 descriptionSlug = "cretaceous_giganotosaurus_description",
                 timeScale = "99.6-95.0",
-                order = 15
+                order = 17
             ),
             DTO(
                 id = 204,
@@ -1937,7 +2057,7 @@ class LifeFormDataStore : LifeFormDataStoreInterface {
                 titleSlug = "cretaceous_argentinosaurus",
                 descriptionSlug = "cretaceous_argentinosaurus_description",
                 timeScale = "97.0-93.5",
-                order = 16
+                order = 18
             ),
             DTO(
                 id = 214,
@@ -1949,7 +2069,7 @@ class LifeFormDataStore : LifeFormDataStoreInterface {
                 titleSlug = "cretaceous_tylosaurus",
                 descriptionSlug = "cretaceous_tylosaurus_description",
                 timeScale = "92.1-66.043",
-                order = 17
+                order = 19
             ),
             DTO(
                 id = 233,
@@ -1961,7 +2081,7 @@ class LifeFormDataStore : LifeFormDataStoreInterface {
                 titleSlug = "cretaceous_megaraptor",
                 descriptionSlug = "cretaceous_megaraptor_description",
                 timeScale = "90.0-88.0",
-                order = 18
+                order = 20
             ),
             DTO(
                 id = 149,
@@ -1973,7 +2093,7 @@ class LifeFormDataStore : LifeFormDataStoreInterface {
                 titleSlug = "cretaceous_pteranodon",
                 descriptionSlug = "cretaceous_pteranodon_description",
                 timeScale = "86.0-78.25",
-                order = 19
+                order = 21
             ),
             DTO(
                 id = 93,
@@ -1985,7 +2105,7 @@ class LifeFormDataStore : LifeFormDataStoreInterface {
                 titleSlug = "cretaceous_mosasaurus",
                 descriptionSlug = "cretaceous_mosasaurus_description",
                 timeScale = "82.7-66.043",
-                order = 20
+                order = 22
             ),
             DTO(
                 id = 231,
@@ -1997,7 +2117,7 @@ class LifeFormDataStore : LifeFormDataStoreInterface {
                 titleSlug = "cretaceous_chasmosaurus",
                 descriptionSlug = "cretaceous_chasmosaurus_description",
                 timeScale = "77.0-74.0",
-                order = 21
+                order = 23
             ),
             DTO(
                 id = 206,
@@ -2009,7 +2129,7 @@ class LifeFormDataStore : LifeFormDataStoreInterface {
                 titleSlug = "cretaceous_parasaurolophus",
                 descriptionSlug = "cretaceous_parasaurolophus_description",
                 timeScale = "76.5-73.0",
-                order = 22
+                order = 24
             ),
             DTO(
                 id = 234,
@@ -2021,7 +2141,7 @@ class LifeFormDataStore : LifeFormDataStoreInterface {
                 titleSlug = "cretaceous_ornithomimus",
                 descriptionSlug = "cretaceous_ornithomimus_description",
                 timeScale = "76.5-66.043",
-                order = 23
+                order = 25
             ),
             DTO(
                 id = 81,
@@ -2033,7 +2153,7 @@ class LifeFormDataStore : LifeFormDataStoreInterface {
                 titleSlug = "cretaceous_linhenykus",
                 descriptionSlug = "cretaceous_linhenykus_description",
                 timeScale = "75.0-70.6",
-                order = 24
+                order = 26
             ),
             DTO(
                 id = 202,
@@ -2045,7 +2165,7 @@ class LifeFormDataStore : LifeFormDataStoreInterface {
                 titleSlug = "cretaceous_oviraptor",
                 descriptionSlug = "cretaceous_oviraptor_description",
                 timeScale = "75.0-70.6",
-                order = 25
+                order = 27
             ),
             DTO(
                 id = 207,
@@ -2057,7 +2177,7 @@ class LifeFormDataStore : LifeFormDataStoreInterface {
                 titleSlug = "cretaceous_protoceratops",
                 descriptionSlug = "cretaceous_protoceratops_description",
                 timeScale = "75.0-70.6",
-                order = 26
+                order = 28
             ),
             DTO(
                 id = 82,
@@ -2069,7 +2189,7 @@ class LifeFormDataStore : LifeFormDataStoreInterface {
                 titleSlug = "cretaceous_velociraptor",
                 descriptionSlug = "cretaceous_velociraptor_description",
                 timeScale = "75.0-70.6",
-                order = 27
+                order = 29
             ),
             DTO(
                 id = 210,
@@ -2081,7 +2201,7 @@ class LifeFormDataStore : LifeFormDataStoreInterface {
                 titleSlug = "cretaceous_edmontosaurus",
                 descriptionSlug = "cretaceous_edmontosaurus_description",
                 timeScale = "73.0-66.043",
-                order = 28
+                order = 30
             ),
             DTO(
                 id = 88,
@@ -2093,7 +2213,7 @@ class LifeFormDataStore : LifeFormDataStoreInterface {
                 titleSlug = "cretaceous_tsintaosaurus",
                 descriptionSlug = "cretaceous_tsintaosaurus_description",
                 timeScale = "72.0-66.043",
-                order = 29
+                order = 31
             ),
             DTO(
                 id = 203,
@@ -2105,7 +2225,7 @@ class LifeFormDataStore : LifeFormDataStoreInterface {
                 titleSlug = "cretaceous_beelzebufo",
                 descriptionSlug = "cretaceous_beelzebufo_description",
                 timeScale = "70.6-66.043",
-                order = 30
+                order = 32
             ),
             DTO(
                 id = 89,
@@ -2117,7 +2237,7 @@ class LifeFormDataStore : LifeFormDataStoreInterface {
                 titleSlug = "cretaceous_deinocherus",
                 descriptionSlug = "cretaceous_deinocherus_description",
                 timeScale = "70.6-66.043",
-                order = 31
+                order = 33
             ),
             DTO(
                 id = 235,
@@ -2129,7 +2249,7 @@ class LifeFormDataStore : LifeFormDataStoreInterface {
                 titleSlug = "cretaceous_pachyrhinosaurus",
                 descriptionSlug = "cretaceous_pachyrhinosaurus_description",
                 timeScale = "73.5-71.0",
-                order = 32
+                order = 34
             ),
             DTO(
                 id = 212,
@@ -2141,7 +2261,7 @@ class LifeFormDataStore : LifeFormDataStoreInterface {
                 titleSlug = "cretaceous_isisaurus",
                 descriptionSlug = "cretaceous_isisaurus_description",
                 timeScale = "73.0-66.043",
-                order = 33
+                order = 35
             ),
             DTO(
                 id = 211,
@@ -2153,7 +2273,7 @@ class LifeFormDataStore : LifeFormDataStoreInterface {
                 titleSlug = "cretaceous_majungasaurus",
                 descriptionSlug = "cretaceous_majungasaurus_description",
                 timeScale = "73.0-66.043",
-                order = 34
+                order = 36
             ),
             DTO(
                 id = 232,
@@ -2165,7 +2285,7 @@ class LifeFormDataStore : LifeFormDataStoreInterface {
                 titleSlug = "cretaceous_hatzegopteryx",
                 descriptionSlug = "cretaceous_hatzegopteryx_description",
                 timeScale = "72.0-66.043",
-                order = 35
+                order = 37
             ),
             DTO(
                 id = 84,
@@ -2177,7 +2297,7 @@ class LifeFormDataStore : LifeFormDataStoreInterface {
                 titleSlug = "cretaceous_pachycephalosaurus",
                 descriptionSlug = "cretaceous_pachycephalosaurus_description",
                 timeScale = "70.6-66.043",
-                order = 36
+                order = 38
             ),
             DTO(
                 id = 87,
@@ -2189,7 +2309,7 @@ class LifeFormDataStore : LifeFormDataStoreInterface {
                 titleSlug = "cretaceous_therizinosaurus",
                 descriptionSlug = "cretaceous_therizinosaurus_description",
                 timeScale = "70.6-66.043",
-                order = 37
+                order = 39
             ),
             DTO(
                 id = 151,
@@ -2201,7 +2321,7 @@ class LifeFormDataStore : LifeFormDataStoreInterface {
                 titleSlug = "cretaceous_saltasaurus",
                 descriptionSlug = "cretaceous_saltasaurus_description",
                 timeScale = "70.0-68.0",
-                order = 38
+                order = 40
             ),
             DTO(
                 id = 150,
@@ -2213,7 +2333,7 @@ class LifeFormDataStore : LifeFormDataStoreInterface {
                 titleSlug = "cretaceous_carnotaurus",
                 descriptionSlug = "cretaceous_carnotaurus_description",
                 timeScale = "69.0-66.043",
-                order = 39
+                order = 41
             ),
             DTO(
                 id = 86,
@@ -2225,7 +2345,7 @@ class LifeFormDataStore : LifeFormDataStoreInterface {
                 titleSlug = "cretaceous_ankylosaurus",
                 descriptionSlug = "cretaceous_ankylosaurus_description",
                 timeScale = "68.6-66.043",
-                order = 40
+                order = 42
             ),
             DTO(
                 id = 208,
@@ -2237,7 +2357,7 @@ class LifeFormDataStore : LifeFormDataStoreInterface {
                 titleSlug = "cretaceous_dakotaraptor",
                 descriptionSlug = "cretaceous_dakotaraptor_description",
                 timeScale = "68.6-66.043",
-                order = 41
+                order = 43
             ),
             DTO(
                 id = 91,
@@ -2249,7 +2369,7 @@ class LifeFormDataStore : LifeFormDataStoreInterface {
                 titleSlug = "cretaceous_quetzalcoatlus",
                 descriptionSlug = "cretaceous_quetzalcoatlus_description",
                 timeScale = "68.6-66.043",
-                order = 42
+                order = 44
             ),
             DTO(
                 id = 85,
@@ -2261,7 +2381,7 @@ class LifeFormDataStore : LifeFormDataStoreInterface {
                 titleSlug = "cretaceous_triceratops",
                 descriptionSlug = "cretaceous_triceratops_description",
                 timeScale = "68.6-66.043",
-                order = 43
+                order = 45
             ),
             DTO(
                 id = 79,
@@ -2273,7 +2393,7 @@ class LifeFormDataStore : LifeFormDataStoreInterface {
                 titleSlug = "cretaceous_tyrannosaurus",
                 descriptionSlug = "cretaceous_tyrannosaurus_description",
                 timeScale = "68.6-66.043",
-                order = 44
+                order = 46
             )
         )
     }
@@ -2604,8 +2724,8 @@ class LifeFormDataStore : LifeFormDataStoreInterface {
                 artworkAuthor = "A. Gennari",
                 additionalArtworkId = "item_neogene_livyatan_info",
                 additionalArtworkAuthor = null,
-                titleSlug = "neogene_levyatan",
-                descriptionSlug = "neogene_levyatan_description",
+                titleSlug = "neogene_livyatan",
+                descriptionSlug = "neogene_livyatan_description",
                 timeScale = "9.9-5.0",
                 order = 7
             ),
@@ -2837,8 +2957,8 @@ class LifeFormDataStore : LifeFormDataStoreInterface {
                 artworkAuthor = "Daniel Eskridge",
                 additionalArtworkId = "item_quaternary_mammuthus_info",
                 additionalArtworkAuthor = null,
-                titleSlug = "quaternary_mammutus",
-                descriptionSlug = "quaternary_mammutus_description",
+                titleSlug = "quaternary_mammuthus",
+                descriptionSlug = "quaternary_mammuthus_description",
                 timeScale = "6.2-0.0037",
                 order = 12
             ),

@@ -8,7 +8,11 @@ apply plugin: 'kotlinx-serialization'
 apply plugin: 'org.jetbrains.kotlin.plugin.compose'
 
 android {
-    compileSdk 37
+    compileSdk {
+        version = release(37) {
+            minorApiLevel = 1
+        }
+    }
 
     def localProperties = new Properties()
     def localPropertiesFile = rootProject.file("local.properties")
@@ -22,8 +26,8 @@ android {
 
         if (this.name == 'app') {
             applicationId "com.zigis.paleontologas"
-            versionName "3.18.0"
-            versionCode 55
+            versionName "3.20.0"
+            versionCode 57
         }
 
         buildConfigField "String", "GOOGLE_SERVER_CLIENT_ID", "\"${googleServerClientId}\""

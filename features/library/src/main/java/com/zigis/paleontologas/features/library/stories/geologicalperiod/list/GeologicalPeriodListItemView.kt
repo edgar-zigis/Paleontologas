@@ -79,7 +79,7 @@ fun LanguageListItemPreview() {
     GeologicalPeriodListItemView(
         item = GeologicalPeriodListItem(
             id = 0,
-            title = "quaternary_mammutus",
+            title = "quaternary_mammuthus",
             thumbnail = "item_quaternary_mammuthus_thumb"
         )
     ) {

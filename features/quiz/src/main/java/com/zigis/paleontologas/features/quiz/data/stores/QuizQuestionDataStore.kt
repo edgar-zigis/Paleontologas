@@ -43,10 +43,10 @@ class QuizQuestionDataStore : QuizQuestionDataStoreProtocol {
         (1..32).map { DTO(it, "archean", Question.Category.PRECAMBRIAN) }
 
     private fun getProterozoicQuestionDefinitions(): List<DTO> =
-        (1..70).map { DTO(it, "proterozoic", Question.Category.PRECAMBRIAN) }
+        (1..93).map { DTO(it, "proterozoic", Question.Category.PRECAMBRIAN) }
 
     private fun getCambrianQuestionDefinitions(): List<DTO> =
-        (1..94).map { DTO(it, "cambrian", Question.Category.PALEOZOIC) }
+        (1..118).map { DTO(it, "cambrian", Question.Category.PALEOZOIC) }
 
     private fun getOrdovicianQuestionDefinitions(): List<DTO> =
         (1..57).map { DTO(it, "ordovician", Question.Category.PALEOZOIC) }
@@ -70,7 +70,7 @@ class QuizQuestionDataStore : QuizQuestionDataStoreProtocol {
         (1..153).map { DTO(it, "jurassic", Question.Category.MESOZOIC) }
 
     private fun getCretaceousQuestionDefinitions(): List<DTO> =
-        (1..274).map { DTO(it, "cretaceous", Question.Category.MESOZOIC) }
+        (1..286).map { DTO(it, "cretaceous", Question.Category.MESOZOIC) }
 
     private fun getPaleogeneQuestionDefinitions(): List<DTO> =
         (1..130).map { DTO(it, "paleogene", Question.Category.CENOZOIC) }

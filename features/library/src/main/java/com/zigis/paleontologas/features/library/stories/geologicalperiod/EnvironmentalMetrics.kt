@@ -113,6 +113,18 @@ fun EnvironmentalMetrics(
     val average = if (duration > 0) {
         populated.sumOf { it.values.trapezoidalAverage() * it.duration } / duration
     } else values.trapezoidalAverage()
+    val dataMinimum = values.minOrNull()
+    val dataMaximum = values.maxOrNull()
+    val yAxisMinimum = when {
+        metric == EnvironmentalMetric.OXYGEN -> 0.0
+        dataMinimum != null && dataMinimum > 0 -> 0.0
+        else -> null
+    }
+    val yAxisMaximum = when {
+        metric == EnvironmentalMetric.OXYGEN -> null
+        dataMaximum != null && dataMaximum < 35 -> 35.0
+        else -> null
+    }
 
     Column(modifier = modifier, verticalArrangement = Arrangement.spacedBy(12.dp)) {
         Row(
@@ -167,6 +179,8 @@ fun EnvironmentalMetrics(
             timeScale = timeScale,
             segments = segments,
             colorBands = metric.bands,
+            yAxisMinimum = yAxisMinimum,
+            yAxisMaximum = yAxisMaximum,
             emptyRangeLabel = if (metric == EnvironmentalMetric.SEA) stringResource(R.string.water_in_vaporized_state) else null
         )
     }
@@ -194,14 +208,16 @@ private fun PeriodMetricPlot(
     timeScale: String,
     segments: List<MetricSegment>,
     colorBands: List<Pair<Double, Color>>,
+    yAxisMinimum: Double?,
+    yAxisMaximum: Double?,
     emptyRangeLabel: String?
 ) {
     val samples = remember(segments) { createSamples(segments) }
     if (samples.size < 2) return
 
     val values = samples.map { it.value }
-    val minimum = values.min()
-    val maximum = values.max()
+    val minimum = yAxisMinimum ?: values.min()
+    val maximum = yAxisMaximum ?: values.max()
     val bounds = timeScale.split('-', limit = 2).let { it.first() to (it.getOrNull(1) ?: it.first()) }
     var animate by remember(segments) { mutableStateOf(false) }
     val progress by animateFloatAsState(if (animate) 1f else 0f, tween(1200), label = "metric draw")

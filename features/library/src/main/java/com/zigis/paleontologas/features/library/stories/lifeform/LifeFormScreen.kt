@@ -205,11 +205,11 @@ private fun LifeFormScreenUiImplementation(
 private fun LifeFormScreenPreview() {
     LifeFormScreenUiImplementation(
         viewState = LifeFormScreenState(
-            title = "quaternary_mammutus",
+            title = "quaternary_mammuthus",
             artwork = "item_quaternary_mammuthus",
             artworkAuthor = "",
             timeScale = "5.332-0.0037",
-            description = "quaternary_mammutus_description",
+            description = "quaternary_mammuthus_description",
             additionalArtworkAuthor = "",
             additionalArtwork = "item_quaternary_mammuthus_info"
         )
