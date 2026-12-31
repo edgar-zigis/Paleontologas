@@ -132,11 +132,10 @@ private fun LifeFormScreenUiImplementation(
                     text = context.getString(R.string.mya, viewState.timeScale),
                     color = ApplicationTheme.colors.contentText,
                     style = ApplicationTheme.typography.subtitle1,
-                    fontStyle = FontStyle.Italic,
                     maxLines = 1,
                     modifier = Modifier
                         .fillMaxWidth()
-                        .padding(start = 8.dp, top = 0.dp, end = 8.dp, bottom = 8.dp)
+                        .padding(start = 8.dp, top = 0.dp, end = 8.dp, bottom = 4.dp)
                 )
 
                 Row(

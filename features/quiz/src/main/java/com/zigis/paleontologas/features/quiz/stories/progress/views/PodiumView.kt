@@ -144,7 +144,7 @@ private fun PodiumColumn(
                     text = "#$rank",
                     color = ApplicationTheme.colors.contentText,
                     style = TextStyle(
-                        fontSize = 29.sp,
+                        fontSize = 27.sp,
                         fontFamily = ThemeFonts.Gilroy,
                         fontWeight = FontWeight.Bold
                     )

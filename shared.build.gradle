@@ -26,8 +26,8 @@ android {
 
         if (this.name == 'app') {
             applicationId "com.zigis.paleontologas"
-            versionName "3.20.0"
-            versionCode 57
+            versionName "3.21.0"
+            versionCode 58
         }
 
         buildConfigField "String", "GOOGLE_SERVER_CLIENT_ID", "\"${googleServerClientId}\""
