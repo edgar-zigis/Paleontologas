@@ -26,15 +26,13 @@ class DataMigrationManager(
             updateRepositories(currentApplicationVersion)
         }
 
-        if (previousApplicationVersion == null) {
-            return
-        }
+        if (previousApplicationVersion != null) {
+            val previousVersion = ApplicationVersion(previousApplicationVersion)
+            val currentVersion = ApplicationVersion(currentApplicationVersion)
 
-        val previousVersion = ApplicationVersion(previousApplicationVersion)
-        val currentVersion = ApplicationVersion(currentApplicationVersion)
-
-        if (previousVersion != currentVersion) {
-            updateRepositories(currentVersion.version)
+            if (previousVersion != currentVersion) {
+                updateRepositories(currentVersion.version)
+            }
         }
     }
 
