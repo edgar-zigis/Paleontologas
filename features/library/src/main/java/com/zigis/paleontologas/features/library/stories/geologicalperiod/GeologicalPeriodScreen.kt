@@ -167,7 +167,6 @@ private fun GeologicalPeriodScreenUiImplementation(
                     text = stringResource(R.string.mya, viewState.timeScale),
                     color = ApplicationTheme.colors.contentText,
                     style = ApplicationTheme.typography.subtitle1,
-                    fontStyle = FontStyle.Italic,
                     maxLines = 1,
                     modifier = Modifier
                         .fillMaxWidth()

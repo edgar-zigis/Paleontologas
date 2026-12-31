@@ -1193,6 +1193,18 @@ class LifeFormDataStore : LifeFormDataStoreInterface {
                 order = 5
             ),
             DTO(
+                id = 251,
+                thumbnailId = "item_permian_cotylorhynchus_thumb",
+                artworkId = "item_permian_cotylorhynchus",
+                artworkAuthor = "Gabriel Ugueto",
+                additionalArtworkId = "item_permian_cotylorhynchus_info",
+                additionalArtworkAuthor = null,
+                titleSlug = "permian_cotylorhynchus",
+                descriptionSlug = "permian_cotylorhynchus_description",
+                timeScale = "279.5-270.0",
+                order = 6
+            ),
+            DTO(
                 id = 53,
                 thumbnailId = "item_permian_titanophoneus_thumb",
                 artworkId = "item_permian_titanophoneus",
@@ -1202,7 +1214,7 @@ class LifeFormDataStore : LifeFormDataStoreInterface {
                 titleSlug = "permian_titanophoneus",
                 descriptionSlug = "permian_titanophoneus_description",
                 timeScale = "268.0-265.0",
-                order = 6
+                order = 7
             ),
             DTO(
                 id = 54,
@@ -1214,7 +1226,7 @@ class LifeFormDataStore : LifeFormDataStoreInterface {
                 titleSlug = "permian_estemmenosuchus",
                 descriptionSlug = "permian_estemmenosuchus_description",
                 timeScale = "267.0-260.0",
-                order = 7
+                order = 8
             ),
             DTO(
                 id = 185,
@@ -1226,7 +1238,19 @@ class LifeFormDataStore : LifeFormDataStoreInterface {
                 titleSlug = "permian_eunotosaurus",
                 descriptionSlug = "permian_eunotosaurus_description",
                 timeScale = "265.8-259.0",
-                order = 8
+                order = 9
+            ),
+            DTO(
+                id = 252,
+                thumbnailId = "item_permian_lalieudorhynchus_thumb",
+                artworkId = "item_permian_lalieudorhynchus",
+                artworkAuthor = "Frederik Spindler",
+                additionalArtworkId = "item_permian_lalieudorhynchus_info",
+                additionalArtworkAuthor = null,
+                titleSlug = "permian_lalieudorhynchus",
+                descriptionSlug = "permian_lalieudorhynchus_description",
+                timeScale = "265.0-264.0",
+                order = 10
             ),
             DTO(
                 id = 181,
@@ -1238,7 +1262,7 @@ class LifeFormDataStore : LifeFormDataStoreInterface {
                 titleSlug = "permian_moschops",
                 descriptionSlug = "permian_moschops_description",
                 timeScale = "265.0-260.0",
-                order = 9
+                order = 11
             ),
             DTO(
                 id = 55,
@@ -1250,7 +1274,7 @@ class LifeFormDataStore : LifeFormDataStoreInterface {
                 titleSlug = "permian_gorgonops",
                 descriptionSlug = "permian_gorgonops_description",
                 timeScale = "260.0-254.0",
-                order = 10
+                order = 12
             ),
             DTO(
                 id = 59,
@@ -1262,7 +1286,7 @@ class LifeFormDataStore : LifeFormDataStoreInterface {
                 titleSlug = "permian_lystrosaurus",
                 descriptionSlug = "permian_lystrosaurus_description",
                 timeScale = "255.0-248.0",
-                order = 11
+                order = 13
             ),
             DTO(
                 id = 170,
@@ -1274,7 +1298,7 @@ class LifeFormDataStore : LifeFormDataStoreInterface {
                 titleSlug = "permian_thrinaxodon",
                 descriptionSlug = "permian_thrinaxodon_description",
                 timeScale = "252.0-247.0",
-                order = 12
+                order = 14
             )
         )
     }
@@ -1318,6 +1342,18 @@ class LifeFormDataStore : LifeFormDataStoreInterface {
                 order = 3
             ),
             DTO(
+                id = 255,
+                thumbnailId = "item_triassic_mirasaura_thumb",
+                artworkId = "item_triassic_mirasaura",
+                artworkAuthor = "Gabriel Ugueto",
+                additionalArtworkId = "item_triassic_mirasaura_info",
+                additionalArtworkAuthor = null,
+                titleSlug = "triassic_mirasaura",
+                descriptionSlug = "triassic_mirasaura_description",
+                timeScale = "247.0-242.0",
+                order = 4
+            ),
+            DTO(
                 id = 145,
                 thumbnailId = "item_triassic_atopodentatus_thumb",
                 artworkId = "item_triassic_atopodentatus",
@@ -1327,7 +1363,19 @@ class LifeFormDataStore : LifeFormDataStoreInterface {
                 titleSlug = "triassic_atopodentatus",
                 descriptionSlug = "triassic_atopodentatus_description",
                 timeScale = "247.0-240.0",
-                order = 4
+                order = 5
+            ),
+            DTO(
+                id = 253,
+                thumbnailId = "item_triassic_dinodontosaurus_thumb",
+                artworkId = "item_triassic_dinodontosaurus",
+                artworkAuthor = "Gabriel Ugueto",
+                additionalArtworkId = "item_triassic_dinodontosaurus_info",
+                additionalArtworkAuthor = null,
+                titleSlug = "triassic_dinodontosaurus",
+                descriptionSlug = "triassic_dinodontosaurus_description",
+                timeScale = "242.0-229.0",
+                order = 6
             ),
             DTO(
                 id = 153,
@@ -1339,7 +1387,19 @@ class LifeFormDataStore : LifeFormDataStoreInterface {
                 titleSlug = "triassic_nothosaurus",
                 descriptionSlug = "triassic_nothosaurus_description",
                 timeScale = "240.0-210.0",
-                order = 5
+                order = 7
+            ),
+            DTO(
+                id = 254,
+                thumbnailId = "item_triassic_gerrothorax_thumb",
+                artworkId = "item_triassic_gerrothorax",
+                artworkAuthor = "Chen Geng",
+                additionalArtworkId = "item_triassic_gerrothorax_info",
+                additionalArtworkAuthor = null,
+                titleSlug = "triassic_gerrothorax",
+                descriptionSlug = "triassic_gerrothorax_description",
+                timeScale = "240.0-201.0",
+                order = 8
             ),
             DTO(
                 id = 147,
@@ -1351,7 +1411,7 @@ class LifeFormDataStore : LifeFormDataStoreInterface {
                 titleSlug = "triassic_postosuchus",
                 descriptionSlug = "triassic_postosuchus_description",
                 timeScale = "237.0-201.4",
-                order = 6
+                order = 9
             ),
             DTO(
                 id = 65,
@@ -1363,7 +1423,7 @@ class LifeFormDataStore : LifeFormDataStoreInterface {
                 titleSlug = "triassic_longisquama",
                 descriptionSlug = "triassic_longisquama_description",
                 timeScale = "235.0-221.5",
-                order = 7
+                order = 10
             ),
             DTO(
                 id = 183,
@@ -1375,7 +1435,19 @@ class LifeFormDataStore : LifeFormDataStoreInterface {
                 titleSlug = "triassic_staurikosaurus",
                 descriptionSlug = "triassic_staurikosaurus_description",
                 timeScale = "233.23-228.0",
-                order = 8
+                order = 11
+            ),
+            DTO(
+                id = 256,
+                thumbnailId = "item_triassic_venetoraptor_thumb",
+                artworkId = "item_triassic_venetoraptor",
+                artworkAuthor = "Caio Fantini",
+                additionalArtworkId = "item_triassic_venetoraptor_info",
+                additionalArtworkAuthor = null,
+                titleSlug = "triassic_venetoraptor",
+                descriptionSlug = "triassic_venetoraptor_description",
+                timeScale = "233.23-228.0",
+                order = 12
             ),
             DTO(
                 id = 148,
@@ -1387,7 +1459,7 @@ class LifeFormDataStore : LifeFormDataStoreInterface {
                 titleSlug = "triassic_shonisaurus",
                 descriptionSlug = "triassic_shonisaurus_description",
                 timeScale = "232.0-212.0",
-                order = 9
+                order = 13
             ),
             DTO(
                 id = 146,
@@ -1399,7 +1471,7 @@ class LifeFormDataStore : LifeFormDataStoreInterface {
                 titleSlug = "triassic_herrerasaurus",
                 descriptionSlug = "triassic_herrerasaurus_description",
                 timeScale = "231.4-228.91",
-                order = 10
+                order = 14
             ),
             DTO(
                 id = 167,
@@ -1411,7 +1483,7 @@ class LifeFormDataStore : LifeFormDataStoreInterface {
                 titleSlug = "triassic_hyperodapedon",
                 descriptionSlug = "triassic_hyperodapedon_description",
                 timeScale = "231.0-227.0",
-                order = 11
+                order = 15
             ),
             DTO(
                 id = 168,
@@ -1423,7 +1495,7 @@ class LifeFormDataStore : LifeFormDataStoreInterface {
                 titleSlug = "triassic_placerias",
                 descriptionSlug = "triassic_placerias_description",
                 timeScale = "230.0-215.0",
-                order = 12
+                order = 16
             ),
             DTO(
                 id = 60,
@@ -1435,7 +1507,7 @@ class LifeFormDataStore : LifeFormDataStoreInterface {
                 titleSlug = "triassic_pterosauria",
                 descriptionSlug = "triassic_pterosauria_description",
                 timeScale = "228.1-66.0",
-                order = 13
+                order = 17
             ),
             DTO(
                 id = 63,
@@ -1447,7 +1519,7 @@ class LifeFormDataStore : LifeFormDataStoreInterface {
                 titleSlug = "triassic_mystriosuchus",
                 descriptionSlug = "triassic_mystriosuchus_description",
                 timeScale = "228.0-212.0",
-                order = 14
+                order = 18
             ),
             DTO(
                 id = 64,
@@ -1459,7 +1531,7 @@ class LifeFormDataStore : LifeFormDataStoreInterface {
                 titleSlug = "triassic_desmatosuchus",
                 descriptionSlug = "triassic_desmatosuchus_description",
                 timeScale = "228.0-210.0",
-                order = 15
+                order = 19
             ),
             DTO(
                 id = 68,
@@ -1471,7 +1543,7 @@ class LifeFormDataStore : LifeFormDataStoreInterface {
                 titleSlug = "triassic_plateosaurus",
                 descriptionSlug = "triassic_plateosaurus_description",
                 timeScale = "227.0-204.0",
-                order = 16
+                order = 20
             ),
             DTO(
                 id = 66,
@@ -1483,7 +1555,7 @@ class LifeFormDataStore : LifeFormDataStoreInterface {
                 titleSlug = "triassic_sharovipteryx",
                 descriptionSlug = "triassic_sharovipteryx_description",
                 timeScale = "225.0-221.5",
-                order = 17
+                order = 21
             ),
             DTO(
                 id = 169,
@@ -1495,7 +1567,7 @@ class LifeFormDataStore : LifeFormDataStoreInterface {
                 titleSlug = "triassic_stagonolepis",
                 descriptionSlug = "triassic_stagonolepis_description",
                 timeScale = "221.0-206.0",
-                order = 18
+                order = 22
             ),
             DTO(
                 id = 182,
@@ -1507,7 +1579,7 @@ class LifeFormDataStore : LifeFormDataStoreInterface {
                 titleSlug = "triassic_fasolasuchus",
                 descriptionSlug = "triassic_fasolasuchus_description",
                 timeScale = "220.0-213.0",
-                order = 19
+                order = 23
             ),
             DTO(
                 id = 184,
@@ -1519,7 +1591,7 @@ class LifeFormDataStore : LifeFormDataStoreInterface {
                 titleSlug = "triassic_coelophysis",
                 descriptionSlug = "triassic_coelophysis_description",
                 timeScale = "215.0-201.4",
-                order = 20
+                order = 24
             ),
             DTO(
                 id = 58,
@@ -1531,7 +1603,7 @@ class LifeFormDataStore : LifeFormDataStoreInterface {
                 titleSlug = "triassic_morganucodon",
                 descriptionSlug = "triassic_morganucodon_description",
                 timeScale = "205.6-164.7",
-                order = 21
+                order = 25
             ),
             DTO(
                 id = 61,
@@ -1543,7 +1615,7 @@ class LifeFormDataStore : LifeFormDataStoreInterface {
                 titleSlug = "triassic_plesiosauria",
                 descriptionSlug = "triassic_plesiosauria_description",
                 timeScale = "203.6-66.0",
-                order = 22
+                order = 26
             )
         )
     }
@@ -2670,6 +2742,18 @@ class LifeFormDataStore : LifeFormDataStoreInterface {
                 order = 2
             ),
             DTO(
+                id = 257,
+                thumbnailId = "item_neogene_discokeryx_thumb",
+                artworkId = "item_neogene_discokeryx",
+                artworkAuthor = "Xiaocong Guo",
+                additionalArtworkId = "item_neogene_discokeryx_info",
+                additionalArtworkAuthor = null,
+                titleSlug = "neogene_discokeryx",
+                descriptionSlug = "neogene_discokeryx_description",
+                timeScale = "17.0-16.9",
+                order = 3
+            ),
+            DTO(
                 id = 107,
                 thumbnailId = "item_neogene_platybelodon_thumb",
                 artworkId = "item_neogene_platybelodon",
@@ -2679,7 +2763,19 @@ class LifeFormDataStore : LifeFormDataStoreInterface {
                 titleSlug = "neogene_platybelodon",
                 descriptionSlug = "neogene_platybelodon_description",
                 timeScale = "15.97-10.0",
-                order = 3
+                order = 4
+            ),
+            DTO(
+                id = 258,
+                thumbnailId = "item_neogene_vampyrocamelus_thumb",
+                artworkId = "item_neogene_vampyrocamelus",
+                artworkAuthor = "The Brighter Side of News",
+                additionalArtworkId = "item_neogene_vampyrocamelus_info",
+                additionalArtworkAuthor = null,
+                titleSlug = "neogene_vampyrocamelus",
+                descriptionSlug = "neogene_vampyrocamelus_description",
+                timeScale = "13.0-9.0",
+                order = 5
             ),
             DTO(
                 id = 105,
@@ -2691,7 +2787,7 @@ class LifeFormDataStore : LifeFormDataStoreInterface {
                 titleSlug = "neogene_deinotherium",
                 descriptionSlug = "neogene_deinotherium_description",
                 timeScale = "13.0-1.0",
-                order = 4
+                order = 6
             ),
             DTO(
                 id = 164,
@@ -2703,7 +2799,7 @@ class LifeFormDataStore : LifeFormDataStoreInterface {
                 titleSlug = "neogene_machairodus",
                 descriptionSlug = "neogene_machairodus_description",
                 timeScale = "12.5-8.7",
-                order = 5
+                order = 7
             ),
             DTO(
                 id = 162,
@@ -2715,7 +2811,7 @@ class LifeFormDataStore : LifeFormDataStoreInterface {
                 titleSlug = "neogene_hipparion",
                 descriptionSlug = "neogene_hipparion_description",
                 timeScale = "9.9-5.3",
-                order = 6
+                order = 8
             ),
             DTO(
                 id = 110,
@@ -2727,7 +2823,7 @@ class LifeFormDataStore : LifeFormDataStoreInterface {
                 titleSlug = "neogene_livyatan",
                 descriptionSlug = "neogene_livyatan_description",
                 timeScale = "9.9-5.0",
-                order = 7
+                order = 9
             ),
             DTO(
                 id = 103,
@@ -2739,7 +2835,7 @@ class LifeFormDataStore : LifeFormDataStoreInterface {
                 titleSlug = "neogene_argentavis",
                 descriptionSlug = "neogene_argentavis_description",
                 timeScale = "9.0-6.8",
-                order = 8
+                order = 10
             ),
             DTO(
                 id = 217,
@@ -2751,7 +2847,7 @@ class LifeFormDataStore : LifeFormDataStoreInterface {
                 titleSlug = "neogene_thylacosmilus",
                 descriptionSlug = "neogene_thylacosmilus_description",
                 timeScale = "9.0-3.0",
-                order = 9
+                order = 11
             ),
             DTO(
                 id = 106,
@@ -2763,7 +2859,7 @@ class LifeFormDataStore : LifeFormDataStoreInterface {
                 titleSlug = "neogene_stegotetrabelodon",
                 descriptionSlug = "neogene_stegotetrabelodon_description",
                 timeScale = "8.0-4.2",
-                order = 10
+                order = 12
             ),
             DTO(
                 id = 165,
@@ -2775,7 +2871,7 @@ class LifeFormDataStore : LifeFormDataStoreInterface {
                 titleSlug = "neogene_thalassocnus",
                 descriptionSlug = "neogene_thalassocnus_description",
                 timeScale = "7.0-3.0",
-                order = 11
+                order = 13
             ),
             DTO(
                 id = 163,
@@ -2787,7 +2883,7 @@ class LifeFormDataStore : LifeFormDataStoreInterface {
                 titleSlug = "neogene_sivatherium",
                 descriptionSlug = "neogene_sivatherium_description",
                 timeScale = "7.0-0.8",
-                order = 12
+                order = 14
             ),
             DTO(
                 id = 108,
@@ -2799,7 +2895,7 @@ class LifeFormDataStore : LifeFormDataStoreInterface {
                 titleSlug = "neogene_ardipithecus",
                 descriptionSlug = "neogene_ardipithecus_description",
                 timeScale = "5.77-4.4",
-                order = 13
+                order = 15
             ),
             DTO(
                 id = 104,
@@ -2811,7 +2907,7 @@ class LifeFormDataStore : LifeFormDataStoreInterface {
                 titleSlug = "neogene_titanis",
                 descriptionSlug = "neogene_titanis_description",
                 timeScale = "5.0-1.8",
-                order = 14
+                order = 16
             )
         )
     }
@@ -2903,6 +2999,18 @@ class LifeFormDataStore : LifeFormDataStoreInterface {
                 order = 7
             ),
             DTO(
+                id = 260,
+                thumbnailId = "item_quaternary_pampatherium_thumb",
+                artworkId = "item_quaternary_pampatherium",
+                artworkAuthor = "Roman Uchytel",
+                additionalArtworkId = "item_quaternary_pampatherium_info",
+                additionalArtworkAuthor = null,
+                titleSlug = "quaternary_pampatherium",
+                descriptionSlug = "quaternary_pampatherium_description",
+                timeScale = "2.58-0.011",
+                order = 8
+            ),
+            DTO(
                 id = 220,
                 thumbnailId = "item_quaternary_macrauchenia_thumb",
                 artworkId = "item_quaternary_macrauchenia",
@@ -2912,7 +3020,7 @@ class LifeFormDataStore : LifeFormDataStoreInterface {
                 titleSlug = "quaternary_macrauchenia",
                 descriptionSlug = "quaternary_macrauchenia_description",
                 timeScale = "7.0-0.01",
-                order = 8
+                order = 9
             ),
             DTO(
                 id = 113,
@@ -2924,7 +3032,7 @@ class LifeFormDataStore : LifeFormDataStoreInterface {
                 titleSlug = "quaternary_megatherium",
                 descriptionSlug = "quaternary_megatherium_description",
                 timeScale = "5.0-0.01",
-                order = 9
+                order = 10
             ),
             DTO(
                 id = 114,
@@ -2936,7 +3044,7 @@ class LifeFormDataStore : LifeFormDataStoreInterface {
                 titleSlug = "quaternary_smilodon",
                 descriptionSlug = "quaternary_smilodon_description",
                 timeScale = "2.5-0.0082",
-                order = 10
+                order = 11
             ),
             DTO(
                 id = 218,
@@ -2948,7 +3056,19 @@ class LifeFormDataStore : LifeFormDataStoreInterface {
                 titleSlug = "quaternary_megaloceros",
                 descriptionSlug = "quaternary_megaloceros_description",
                 timeScale = "0.45-0.0077",
-                order = 11
+                order = 12
+            ),
+            DTO(
+                id = 259,
+                thumbnailId = "item_quaternary_eremotherium_thumb",
+                artworkId = "item_quaternary_eremotherium",
+                artworkAuthor = "Leogon",
+                additionalArtworkId = "item_quaternary_eremotherium_info",
+                additionalArtworkAuthor = null,
+                titleSlug = "quaternary_eremotherium",
+                descriptionSlug = "quaternary_eremotherium_description",
+                timeScale = "4.9-0.0061",
+                order = 13
             ),
             DTO(
                 id = 111,
@@ -2960,7 +3080,7 @@ class LifeFormDataStore : LifeFormDataStoreInterface {
                 titleSlug = "quaternary_mammuthus",
                 descriptionSlug = "quaternary_mammuthus_description",
                 timeScale = "6.2-0.0037",
-                order = 12
+                order = 14
             ),
             DTO(
                 id = 225,
@@ -2972,7 +3092,7 @@ class LifeFormDataStore : LifeFormDataStoreInterface {
                 titleSlug = "quaternary_moa",
                 descriptionSlug = "quaternary_moa_description",
                 timeScale = "17.0-0.0006",
-                order = 13
+                order = 15
             ),
             DTO(
                 id = 228,
@@ -2984,7 +3104,7 @@ class LifeFormDataStore : LifeFormDataStoreInterface {
                 titleSlug = "quaternary_hieraaetus_moorei",
                 descriptionSlug = "quaternary_hieraaetus_moorei_description",
                 timeScale = "1.8-0.0006",
-                order = 14
+                order = 16
             ),
             DTO(
                 id = 121,
@@ -2996,7 +3116,7 @@ class LifeFormDataStore : LifeFormDataStoreInterface {
                 titleSlug = "quaternary_dodo",
                 descriptionSlug = "quaternary_dodo_description",
                 timeScale = "0.012-0.0004",
-                order = 15
+                order = 17
             ),
             DTO(
                 id = 224,
@@ -3008,7 +3128,7 @@ class LifeFormDataStore : LifeFormDataStoreInterface {
                 titleSlug = "quaternary_hydrodamalis_gigas",
                 descriptionSlug = "quaternary_hydrodamalis_gigas_description",
                 timeScale = "0.13-0.00026",
-                order = 16
+                order = 18
             ),
             DTO(
                 id = 226,
@@ -3020,7 +3140,7 @@ class LifeFormDataStore : LifeFormDataStoreInterface {
                 titleSlug = "quaternary_ectopistes_migratorius",
                 descriptionSlug = "quaternary_ectopistes_migratorius_description",
                 timeScale = "5.33-0.00011",
-                order = 17
+                order = 19
             ),
             DTO(
                 id = 223,
@@ -3032,7 +3152,7 @@ class LifeFormDataStore : LifeFormDataStoreInterface {
                 titleSlug = "quaternary_thylacinus",
                 descriptionSlug = "quaternary_thylacinus_description",
                 timeScale = "1.77-0.00008",
-                order = 18
+                order = 20
             ),
             DTO(
                 id = 116,
@@ -3044,7 +3164,7 @@ class LifeFormDataStore : LifeFormDataStoreInterface {
                 titleSlug = "quaternary_xiphosura",
                 descriptionSlug = "quaternary_xiphosura_description",
                 timeScale = "480.0-0.0",
-                order = 19
+                order = 21
             ),
             DTO(
                 id = 115,
@@ -3056,7 +3176,7 @@ class LifeFormDataStore : LifeFormDataStoreInterface {
                 titleSlug = "quaternary_coelacanth",
                 descriptionSlug = "quaternary_coelacanth_description",
                 timeScale = "409.0-0.0",
-                order = 20
+                order = 22
             ),
             DTO(
                 id = 117,
@@ -3068,7 +3188,7 @@ class LifeFormDataStore : LifeFormDataStoreInterface {
                 titleSlug = "quaternary_ginkgo",
                 descriptionSlug = "quaternary_ginkgo_description",
                 timeScale = "270.0-0.0",
-                order = 21
+                order = 23
             ),
             DTO(
                 id = 118,
@@ -3080,7 +3200,7 @@ class LifeFormDataStore : LifeFormDataStoreInterface {
                 titleSlug = "quaternary_welwitschia",
                 descriptionSlug = "quaternary_welwitschia_description",
                 timeScale = "242.0-0.0",
-                order = 22
+                order = 24
             ),
             DTO(
                 id = 120,
@@ -3092,7 +3212,7 @@ class LifeFormDataStore : LifeFormDataStoreInterface {
                 titleSlug = "quaternary_tuatara",
                 descriptionSlug = "quaternary_tuatara_description",
                 timeScale = "244.0-0.0",
-                order = 23
+                order = 25
             ),
             DTO(
                 id = 122,
@@ -3104,7 +3224,7 @@ class LifeFormDataStore : LifeFormDataStoreInterface {
                 titleSlug = "quaternary_human",
                 descriptionSlug = "quaternary_human_description",
                 timeScale = "0.126-0.0",
-                order = 24
+                order = 26
             )
         )
     }

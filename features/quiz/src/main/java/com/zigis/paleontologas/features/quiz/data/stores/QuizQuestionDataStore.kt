@@ -61,10 +61,10 @@ class QuizQuestionDataStore : QuizQuestionDataStoreProtocol {
         (1..116).map { DTO(it, "carboniferous", Question.Category.PALEOZOIC) }
 
     private fun getPermianQuestionDefinitions(): List<DTO> =
-        (1..82).map { DTO(it, "permian", Question.Category.PALEOZOIC) }
+        (1..94).map { DTO(it, "permian", Question.Category.PALEOZOIC) }
 
     private fun getTriassicQuestionDefinitions(): List<DTO> =
-        (1..137).map { DTO(it, "triassic", Question.Category.MESOZOIC) }
+        (1..161).map { DTO(it, "triassic", Question.Category.MESOZOIC) }
 
     private fun getJurassicQuestionDefinitions(): List<DTO> =
         (1..153).map { DTO(it, "jurassic", Question.Category.MESOZOIC) }
@@ -76,10 +76,10 @@ class QuizQuestionDataStore : QuizQuestionDataStoreProtocol {
         (1..130).map { DTO(it, "paleogene", Question.Category.CENOZOIC) }
 
     private fun getNeogeneQuestionDefinitions(): List<DTO> =
-        (1..91).map { DTO(it, "neogene", Question.Category.CENOZOIC) }
+        (1..103).map { DTO(it, "neogene", Question.Category.CENOZOIC) }
 
     private fun getQuaternaryQuestionDefinitions(): List<DTO> =
-        (1..148).map { DTO(it, "quaternary", Question.Category.CENOZOIC) }
+        (1..160).map { DTO(it, "quaternary", Question.Category.CENOZOIC) }
 
     private fun getFutureQuestionDefinitions(): List<DTO> =
         (1..10).map { DTO(it, "future", Question.Category.CENOZOIC) }
