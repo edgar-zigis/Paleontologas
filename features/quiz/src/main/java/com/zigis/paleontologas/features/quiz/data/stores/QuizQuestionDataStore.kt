@@ -67,13 +67,13 @@ class QuizQuestionDataStore : QuizQuestionDataStoreProtocol {
         (1..161).map { DTO(it, "triassic", Question.Category.MESOZOIC) }
 
     private fun getJurassicQuestionDefinitions(): List<DTO> =
-        (1..153).map { DTO(it, "jurassic", Question.Category.MESOZOIC) }
+        (1..189).map { DTO(it, "jurassic", Question.Category.MESOZOIC) }
 
     private fun getCretaceousQuestionDefinitions(): List<DTO> =
-        (1..286).map { DTO(it, "cretaceous", Question.Category.MESOZOIC) }
+        (1..298).map { DTO(it, "cretaceous", Question.Category.MESOZOIC) }
 
     private fun getPaleogeneQuestionDefinitions(): List<DTO> =
-        (1..130).map { DTO(it, "paleogene", Question.Category.CENOZOIC) }
+        (1..142).map { DTO(it, "paleogene", Question.Category.CENOZOIC) }
 
     private fun getNeogeneQuestionDefinitions(): List<DTO> =
         (1..103).map { DTO(it, "neogene", Question.Category.CENOZOIC) }
