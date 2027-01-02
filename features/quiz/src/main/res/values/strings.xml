@@ -11983,7 +11983,7 @@
     <string name="neogene_variant_96_3">Why hoofed mammals began migrating in large seasonal herds</string>
     <string name="neogene_variant_96_4">How Miocene mammals adapted to survive freezing mountain climates</string>
     <string name="neogene_question_97_type">fossil</string>
-    <string name="neogene_question_97_image">item_neogene_discokeryxs_info</string>
+    <string name="neogene_question_97_image">item_neogene_discokeryx_info</string>
     <string name="neogene_question_97">What kind of fossil is shown in this picture?</string>
     <string name="neogene_variant_97_1">Discokeryx</string>
     <string name="neogene_variant_97_2">Barbourofelis</string>
@@ -12094,7 +12094,7 @@
     <string name="quaternary_variant_159_3">Tall mounds of mud and grass used as communal nests</string>
     <string name="quaternary_variant_159_4">Shallow coastal trenches for trapping fish</string>
     <string name="quaternary_question_160_type">fossil</string>
-    <string name="quaternary_question_160_image">item_quaternary_pampatheriuminfo</string>
+    <string name="quaternary_question_160_image">item_quaternary_pampatherium_info</string>
     <string name="quaternary_question_160">What kind of fossil is shown in this picture?</string>
     <string name="quaternary_variant_160_1">Pampatherium</string>
     <string name="quaternary_variant_160_2">Megatherium</string>

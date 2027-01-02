@@ -10396,7 +10396,7 @@
     <string name="neogene_variant_96_3">Tırnaklı memelilerin neden büyük mevsimlik sürüler halinde göç etmeye başladığı</string>
     <string name="neogene_variant_96_4">Miyosen memelilerinin dondurucu dağ iklimlerinde hayatta kalmak için nasıl uyum sağladığı</string>
     <string name="neogene_question_97_type">Fosil</string>
-    <string name="neogene_question_97_image">item_neogene_discokeryxs_info</string>
+    <string name="neogene_question_97_image">item_neogene_discokeryx_info</string>
     <string name="neogene_question_97">Bu görselde hangi fosil gösterilmektedir?</string>
     <string name="neogene_variant_97_1">Discokeryx</string>
     <string name="neogene_variant_97_2">Barbourofelis</string>
@@ -10507,7 +10507,7 @@
     <string name="quaternary_variant_159_3">Ortak yuva olarak kullanılan yüksek çamur ve ot tepecikleri</string>
     <string name="quaternary_variant_159_4">Balık yakalamak için sığ kıyı hendekleri</string>
     <string name="quaternary_question_160_type">fosil</string>
-    <string name="quaternary_question_160_image">item_quaternary_pampatheriuminfo</string>
+    <string name="quaternary_question_160_image">item_quaternary_pampatherium_info</string>
     <string name="quaternary_question_160">Bu görselde ne tür bir fosil gösterilmektedir?</string>
     <string name="quaternary_variant_160_1">Pampatherium</string>
     <string name="quaternary_variant_160_2">Megatherium</string>

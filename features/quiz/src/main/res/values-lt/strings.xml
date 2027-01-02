@@ -11984,7 +11984,7 @@
     <string name="neogene_variant_96_3">Kodėl kanopiniai žinduoliai pradėjo migruoti didelėmis sezoninėmis bandomis</string>
     <string name="neogene_variant_96_4">Kaip mioceno žinduoliai prisitaikė išgyventi stingdančiame kalnų klimate</string>
     <string name="neogene_question_97_type">Fosilija</string>
-    <string name="neogene_question_97_image">item_neogene_discokeryxs_info</string>
+    <string name="neogene_question_97_image">item_neogene_discokeryx_info</string>
     <string name="neogene_question_97">Kokia fosilija pavaizduota šiame paveikslėlyje?</string>
     <string name="neogene_variant_97_1">Discokeryx</string>
     <string name="neogene_variant_97_2">Barbourofelis</string>
@@ -12095,7 +12095,7 @@
     <string name="quaternary_variant_159_3">Aukštus purvo ir žolės kauburius, naudotus kaip bendri lizdai</string>
     <string name="quaternary_variant_159_4">Negilius pakrantės griovius žuvims gaudyti</string>
     <string name="quaternary_question_160_type">fosilija</string>
-    <string name="quaternary_question_160_image">item_quaternary_pampatheriuminfo</string>
+    <string name="quaternary_question_160_image">item_quaternary_pampatherium_info</string>
     <string name="quaternary_question_160">Kokia fosilija pavaizduota šiame paveikslėlyje?</string>
     <string name="quaternary_variant_160_1">Pampatherium</string>
     <string name="quaternary_variant_160_2">Megatherium</string>

@@ -11984,7 +11984,7 @@
     <string name="neogene_variant_96_3">Por que os mamíferos com cascos começaram a migrar em grandes manadas sazonais</string>
     <string name="neogene_variant_96_4">Como os mamíferos do Mioceno se adaptaram para sobreviver ao clima congelante das montanhas</string>
     <string name="neogene_question_97_type">fóssil</string>
-    <string name="neogene_question_97_image">item_neogene_discokeryxs_info</string>
+    <string name="neogene_question_97_image">item_neogene_discokeryx_info</string>
     <string name="neogene_question_97">Qual fóssil é mostrado nesta imagem?</string>
     <string name="neogene_variant_97_1">Discokeryx</string>
     <string name="neogene_variant_97_2">Barbourofelis</string>
@@ -12095,7 +12095,7 @@
     <string name="quaternary_variant_159_3">Montes altos de lama e capim usados como ninhos comunitários</string>
     <string name="quaternary_variant_159_4">Valas costeiras rasas para capturar peixes</string>
     <string name="quaternary_question_160_type">fóssil</string>
-    <string name="quaternary_question_160_image">item_quaternary_pampatheriuminfo</string>
+    <string name="quaternary_question_160_image">item_quaternary_pampatherium_info</string>
     <string name="quaternary_question_160">Que tipo de fóssil é mostrado nesta imagem?</string>
     <string name="quaternary_variant_160_1">Pampatherium</string>
     <string name="quaternary_variant_160_2">Megatherium</string>

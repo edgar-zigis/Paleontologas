@@ -11983,7 +11983,7 @@
  <string name="neogene_variant_96_3">Warum Huftiere begannen, in großen saisonalen Herden zu wandern</string>
  <string name="neogene_variant_96_4">Wie sich Säugetiere im Miozän anpassten, um im eisigen Gebirgsklima zu überleben</string>
  <string name="neogene_question_97_type">Fossil</string>
- <string name="neogene_question_97_image">item_neogene_discokeryxs_info</string>
+ <string name="neogene_question_97_image">item_neogene_discokeryx_info</string>
  <string name="neogene_question_97">Welches Fossil ist auf diesem Bild zu sehen?</string>
  <string name="neogene_variant_97_1">Discokeryx</string>
  <string name="neogene_variant_97_2">Barbourofelis</string>
@@ -12094,7 +12094,7 @@
  <string name="quaternary_variant_159_3">Hohe Hügel aus Schlamm und Gras, die als Gemeinschaftsnester dienten</string>
  <string name="quaternary_variant_159_4">Flache Küstengräben zum Fangen von Fischen</string>
  <string name="quaternary_question_160_type">Fossil</string>
- <string name="quaternary_question_160_image">item_quaternary_pampatheriuminfo</string>
+ <string name="quaternary_question_160_image">item_quaternary_pampatherium_info</string>
  <string name="quaternary_question_160">Welches Fossil ist auf diesem Bild zu sehen?</string>
  <string name="quaternary_variant_160_1">Pampatherium</string>
  <string name="quaternary_variant_160_2">Megatherium</string>

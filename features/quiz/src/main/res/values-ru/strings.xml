@@ -11984,7 +11984,7 @@
     <string name="neogene_variant_96_3">Почему копытные млекопитающие стали совершать сезонные миграции большими стадами</string>
     <string name="neogene_variant_96_4">Как млекопитающие миоцена приспособились к выживанию в холодном горном климате</string>
     <string name="neogene_question_97_type">окаменелость</string>
-    <string name="neogene_question_97_image">item_neogene_discokeryxs_info</string>
+    <string name="neogene_question_97_image">item_neogene_discokeryx_info</string>
     <string name="neogene_question_97">Окаменелость какого животного изображена на этой иллюстрации?</string>
     <string name="neogene_variant_97_1">Дискокерикс</string>
     <string name="neogene_variant_97_2">Барбурофелис</string>
@@ -12095,7 +12095,7 @@
     <string name="quaternary_variant_159_3">Высокие насыпи из грязи и травы, служившие общими гнездами</string>
     <string name="quaternary_variant_159_4">Неглубокие прибрежные траншеи для ловли рыбы</string>
     <string name="quaternary_question_160_type">Окаменелость</string>
-    <string name="quaternary_question_160_image">item_quaternary_pampatheriuminfo</string>
+    <string name="quaternary_question_160_image">item_quaternary_pampatherium_info</string>
     <string name="quaternary_question_160">Окаменелость какого животного показана на этом изображении?</string>
     <string name="quaternary_variant_160_1">Пампатерий</string>
     <string name="quaternary_variant_160_2">Мегатерий</string>

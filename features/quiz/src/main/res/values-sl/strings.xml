@@ -11984,7 +11984,7 @@
     <string name="neogene_variant_96_3">Zakaj so se kopitarji začeli seliti v velikih sezonskih čredah</string>
     <string name="neogene_variant_96_4">Kako so se miocenski sesalci prilagodili preživetju v ledenem gorskem podnebju</string>
     <string name="neogene_question_97_type">fosil</string>
-    <string name="neogene_question_97_image">item_neogene_discokeryxs_info</string>
+    <string name="neogene_question_97_image">item_neogene_discokeryx_info</string>
     <string name="neogene_question_97">Kateri fosil je prikazan na tej sliki?</string>
     <string name="neogene_variant_97_1">Discokeryx</string>
     <string name="neogene_variant_97_2">Barbourofelis</string>
@@ -12095,7 +12095,7 @@
     <string name="quaternary_variant_159_3">Visoke gomile iz blata in trave, ki so služile kot skupna gnezda</string>
     <string name="quaternary_variant_159_4">Plitve obalne jarke za lovljenje rib</string>
     <string name="quaternary_question_160_type">fosil</string>
-    <string name="quaternary_question_160_image">item_quaternary_pampatheriuminfo</string>
+    <string name="quaternary_question_160_image">item_quaternary_pampatherium_info</string>
     <string name="quaternary_question_160">Kateri fosil je prikazan na tej sliki?</string>
     <string name="quaternary_variant_160_1">Pampatherium</string>
     <string name="quaternary_variant_160_2">Megatherium</string>

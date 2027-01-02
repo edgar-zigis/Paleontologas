@@ -11983,7 +11983,7 @@
     <string name="neogene_variant_96_3">Por qué los mamíferos ungulados comenzaron a migrar en grandes manadas estacionales</string>
     <string name="neogene_variant_96_4">Cómo se adaptaron los mamíferos del Mioceno para sobrevivir a los gélidos climas montañosos</string>
     <string name="neogene_question_97_type">fósil</string>
-    <string name="neogene_question_97_image">item_neogene_discokeryxs_info</string>
+    <string name="neogene_question_97_image">item_neogene_discokeryx_info</string>
     <string name="neogene_question_97">¿Qué tipo de fósil aparece en esta imagen?</string>
     <string name="neogene_variant_97_1">Discokeryx</string>
     <string name="neogene_variant_97_2">Barbourofelis</string>
@@ -12094,7 +12094,7 @@
     <string name="quaternary_variant_159_3">Altos montículos de barro y hierba utilizados como nidos comunales</string>
     <string name="quaternary_variant_159_4">Zanjas costeras poco profundas para atrapar peces</string>
     <string name="quaternary_question_160_type">fósil</string>
-    <string name="quaternary_question_160_image">item_quaternary_pampatheriuminfo</string>
+    <string name="quaternary_question_160_image">item_quaternary_pampatherium_info</string>
     <string name="quaternary_question_160">¿Qué tipo de fósil se muestra en esta imagen?</string>
     <string name="quaternary_variant_160_1">Pampatherium</string>
     <string name="quaternary_variant_160_2">Megatherium</string>

@@ -10397,7 +10397,7 @@
     <string name="neogene_variant_96_3">Mengapa mamalia berkuku mulai bermigrasi dalam kawanan musiman yang besar</string>
     <string name="neogene_variant_96_4">Bagaimana mamalia Miosen beradaptasi untuk bertahan hidup di iklim pegunungan yang sangat dingin</string>
     <string name="neogene_question_97_type">fosil</string>
-    <string name="neogene_question_97_image">item_neogene_discokeryxs_info</string>
+    <string name="neogene_question_97_image">item_neogene_discokeryx_info</string>
     <string name="neogene_question_97">Fosil apa yang terlihat pada gambar ini?</string>
     <string name="neogene_variant_97_1">Discokeryx</string>
     <string name="neogene_variant_97_2">Barbourofelis</string>
@@ -10508,7 +10508,7 @@
     <string name="quaternary_variant_159_3">Gundukan lumpur dan rumput tinggi yang dijadikan sarang bersama</string>
     <string name="quaternary_variant_159_4">Parit dangkal di pesisir untuk menjebak ikan</string>
     <string name="quaternary_question_160_type">fosil</string>
-    <string name="quaternary_question_160_image">item_quaternary_pampatheriuminfo</string>
+    <string name="quaternary_question_160_image">item_quaternary_pampatherium_info</string>
     <string name="quaternary_question_160">Fosil apa yang tampak pada gambar ini?</string>
     <string name="quaternary_variant_160_1">Pampatherium</string>
     <string name="quaternary_variant_160_2">Megatherium</string>

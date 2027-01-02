@@ -11984,7 +11984,7 @@
     <string name="neogene_variant_96_3">Perché i mammiferi ungulati abbiano iniziato a migrare in grandi mandrie stagionali</string>
     <string name="neogene_variant_96_4">Come i mammiferi del Miocene si siano adattati per sopravvivere ai rigidi climi montani</string>
     <string name="neogene_question_97_type">fossile</string>
-    <string name="neogene_question_97_image">item_neogene_discokeryxs_info</string>
+    <string name="neogene_question_97_image">item_neogene_discokeryx_info</string>
     <string name="neogene_question_97">Quale fossile è raffigurato in questa immagine?</string>
     <string name="neogene_variant_97_1">Discokeryx</string>
     <string name="neogene_variant_97_2">Barbourofelis</string>
@@ -12095,7 +12095,7 @@
     <string name="quaternary_variant_159_3">Alti cumuli di fango ed erba usati come nidi comunitari</string>
     <string name="quaternary_variant_159_4">Trincee costiere poco profonde per intrappolare i pesci</string>
     <string name="quaternary_question_160_type">fossile</string>
-    <string name="quaternary_question_160_image">item_quaternary_pampatheriuminfo</string>
+    <string name="quaternary_question_160_image">item_quaternary_pampatherium_info</string>
     <string name="quaternary_question_160">Che tipo di fossile è mostrato in questa immagine?</string>
     <string name="quaternary_variant_160_1">Pampatherium</string>
     <string name="quaternary_variant_160_2">Megatherium</string>

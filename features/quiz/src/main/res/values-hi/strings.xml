@@ -10397,7 +10397,7 @@
     <string name="neogene_variant_96_3">खुर वाले स्तनधारी बड़े मौसमी झुंडों में प्रवास क्यों करने लगे</string>
     <string name="neogene_variant_96_4">मायोसीन युग के स्तनधारी कड़ाके की ठंड वाले पहाड़ी वातावरण में जीवित रहने के लिए कैसे अनुकूलित हुए</string>
     <string name="neogene_question_97_type">जीवाश्म</string>
-    <string name="neogene_question_97_image">item_neogene_discokeryxs_info</string>
+    <string name="neogene_question_97_image">item_neogene_discokeryx_info</string>
     <string name="neogene_question_97">इस तस्वीर में कौन-सा जीवाश्म दिखाया गया है?</string>
     <string name="neogene_variant_97_1">डिस्कोकेरीक्स</string>
     <string name="neogene_variant_97_2">बारबोरोफेलिस</string>
@@ -10508,7 +10508,7 @@
     <string name="quaternary_variant_159_3">मिट्टी और घास के ऊंचे टीले, जिनका उपयोग सामूहिक घोंसलों के रूप में किया जाता था</string>
     <string name="quaternary_variant_159_4">मछलियां पकड़ने के लिए तट पर बनी उथली खाइयां</string>
     <string name="quaternary_question_160_type">जीवाश्म</string>
-    <string name="quaternary_question_160_image">item_quaternary_pampatheriuminfo</string>
+    <string name="quaternary_question_160_image">item_quaternary_pampatherium_info</string>
     <string name="quaternary_question_160">इस तस्वीर में कौन-सा जीवाश्म दिखाया गया है?</string>
     <string name="quaternary_variant_160_1">पैम्पाथीरियम</string>
     <string name="quaternary_variant_160_2">मेगाथीरियम</string>

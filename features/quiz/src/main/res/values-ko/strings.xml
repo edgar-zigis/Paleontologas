@@ -10397,7 +10397,7 @@
     <string name="neogene_variant_96_3">발굽동물이 계절에 따라 대규모 무리를 지어 이동하기 시작한 이유</string>
     <string name="neogene_variant_96_4">마이오세 포유류가 혹한의 산악 기후에서 살아남기 위해 적응한 방식</string>
     <string name="neogene_question_97_type">화석</string>
-    <string name="neogene_question_97_image">item_neogene_discokeryxs_info</string>
+    <string name="neogene_question_97_image">item_neogene_discokeryx_info</string>
     <string name="neogene_question_97">이 사진 속 화석은 무엇인가요?</string>
     <string name="neogene_variant_97_1">디스코케릭스</string>
     <string name="neogene_variant_97_2">바르보우로펠리스</string>
@@ -10508,7 +10508,7 @@
     <string name="quaternary_variant_159_3">공동 둥지로 쓰인 높은 진흙과 풀 더미</string>
     <string name="quaternary_variant_159_4">물고기를 가두기 위한 해안가의 얕은 도랑</string>
     <string name="quaternary_question_160_type">화석</string>
-    <string name="quaternary_question_160_image">item_quaternary_pampatheriuminfo</string>
+    <string name="quaternary_question_160_image">item_quaternary_pampatherium_info</string>
     <string name="quaternary_question_160">이 사진에 나온 것은 어떤 화석일까요?</string>
     <string name="quaternary_variant_160_1">팜파테리움</string>
     <string name="quaternary_variant_160_2">메가테리움</string>
